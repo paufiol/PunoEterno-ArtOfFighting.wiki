@@ -1,7 +1,7 @@
 
 
 
-##Welcome to the PDF-A--TheArtOfFighting wiki!
+## Welcome to the PDF-A--TheArtOfFighting wiki!
 ![Test Image](https://images-na.ssl-images-amazon.com/images/I/811fGdwqf%2BL._SX355_.jpg)
 
 Art of Fighting:
