@@ -6,19 +6,26 @@
 
 ---
 ### Developers
-Carlos Puig
+**Carlos Puig**
 - Responsability: **QA**
 - Github: 
-Francisco Guerrero
+
+**Francisco Guerrero**
 - Responsability : **Code**
 - Github:
-Pau Fiol 
+
+**Pau Fiol** 
 - Responsability: **Design**
 - Github: [Paufiol](https://github.com/paufiol)
-Daniel Ruiz 
+
+**Daniel Ruiz**
 - Responsability: **Art** 
-[xsiro](https://github.com/xsiro)
-- Aitor Luque | Management [Aitorlb7](https://github.com/Aitorlb7)
+- Github: [xsiro](https://github.com/xsiro)
+
+**Aitor Luque**
+- Responsability: **Management**
+- Github: [Aitorlb7](https://github.com/Aitorlb7)
+
 ---
 ### Index
 1. General Analysis
