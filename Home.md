@@ -7,9 +7,9 @@ Art of Fighting it's a member of a trilogy of fighting games released for the Ne
 ### Developers
 - Carlos Puig
 - Francisco Guerrero
-- Pau Fiol (https://github.com/paufiol)
-- Daniel Ruiz (https://github.com/xsiro)
-- Aitor Luque (https://github.com/Aitorlb7)
+- Pau Fiol | [Paufiol](https://github.com/paufiol)
+- Daniel Ruiz | [xsiro](https://github.com/xsiro)
+- Aitor Luque | [Aitorlb7](https://github.com/Aitorlb7)
 ---
 ### Index
 1. General Analysis
