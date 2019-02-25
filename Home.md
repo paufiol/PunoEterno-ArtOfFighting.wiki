@@ -2,13 +2,22 @@
 ![alt text](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/fbf0e537cad50b9826754945035f97e0f6d36c56/Art-of-Fighting-810x400.jpg?raw=true)
 ### Description
 
-Art of Fighting it's a member of a trilogy of fighting games released for the Neo Geo. Following Fatal Fury set in his same fictional universe and crated by SNK, Art of Fighting was released in 1992. Follows the conventional player versus player in a best-out-of-three.
+<body>Art of Fighting it's a member of a trilogy of fighting games released for the Neo Geo. Following Fatal Fury set in his same fictional universe and crated by SNK, Art of Fighting was released in 1992. Follows the conventional player versus player in a best-out-of-three.<\body>
+
 ---
 ### Developers
-- Carlos Puig | QA
-- Francisco Guerrero | Code
-- Pau Fiol | Design [Paufiol](https://github.com/paufiol)
-- Daniel Ruiz | Art [xsiro](https://github.com/xsiro)
+Carlos Puig
+- Responsability: **QA**
+- Github: 
+Francisco Guerrero
+- Responsability : **Code**
+- Github:
+Pau Fiol 
+- Responsability: **Design**
+- Github: [Paufiol](https://github.com/paufiol)
+Daniel Ruiz 
+- Responsability: **Art** 
+[xsiro](https://github.com/xsiro)
 - Aitor Luque | Management [Aitorlb7](https://github.com/Aitorlb7)
 ---
 ### Index
