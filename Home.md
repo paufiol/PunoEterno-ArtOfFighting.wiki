@@ -5,32 +5,18 @@
 Art of Fighting it's a member of a trilogy of fighting games released for the Neo Geo. Following Fatal Fury set in his same fictional universe and crated by SNK, Art of Fighting was released in 1992. Follows the conventional player versus player in a best-out-of-three.
 ---
 ### Developers
-- Carlos Puig
-- Francisco Guerrero
-- Pau Fiol | [Paufiol](https://github.com/paufiol)
-- Daniel Ruiz | [xsiro](https://github.com/xsiro)
-- Aitor Luque | [Aitorlb7](https://github.com/Aitorlb7)
+- Carlos Puig | QA
+- Francisco Guerrero | Code
+- Pau Fiol | Design [Paufiol](https://github.com/paufiol)
+- Daniel Ruiz | Art [xsiro](https://github.com/xsiro)
+- Aitor Luque | Management [Aitorlb7](https://github.com/Aitorlb7)
 ---
 ### Index
 1. General Analysis
-- 
-- Technical profile
-- History of the game
 2. Design
-- Narrative structure
-- Analysis of each level
-- Gameplay
 3. UI
-- Menu workflow
-- HUD Analysis
-- Spritesheet of all the UI elements
 4. Audio
-- Music
-- FX
 5. Art
-- Mood analysis
-- Sprites
-- Level art
 ---
 (Team photo)
 
