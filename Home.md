@@ -8,11 +8,11 @@
 ### Developers
 **Carlos Puig**
 - Responsability: **QA**
-- Github: 
+- Github: [minipuig666](https://github.com/minipuig666)
 
 **Francisco Guerrero**
 - Responsability : **Code**
-- Github:
+- Github: [FranGV98](https://github.com/FranGV98)
 
 **Pau Fiol** 
 - Responsability: **Design**
