@@ -2,11 +2,9 @@
 ![alt text](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/fbf0e537cad50b9826754945035f97e0f6d36c56/Art-of-Fighting-810x400.jpg?raw=true)
 ### Description
 
-<body>    The Art of Fighting is a 2D arcade fight game developed in 1992 by the japanese company SNK originally for their NEO·GEO system, being the second installment of a triology that started with Fatal Fury in 1991. 
-
-     The main goal of the game is to rescue the sister of one of the main characters by fighting NPCs in karate-like fights in best-of-three formats. To do so, the player will have a series of simple attacks, combos based on combinations of those same attacks and special attacks that work as a part of a innovative at the time system of energy.
-
-    The Art of Fighting is also regarded as a pioneer with features such as an energy bar which is depleted by using special moves or taunts, changing textures on characters depending on the damage taken, slow motion on KO or varying zoom depending on the distance between characters.<\body>
+<body>  <p>  The Art of Fighting is a 2D arcade fight game developed in 1992 by the japanese company SNK originally for their NEO·GEO system, being the second installment of a triology that started with Fatal Fury in 1991. </p>
+    <p> The main goal of the game is to rescue the sister of one of the main characters by fighting NPCs in karate-like fights in best-of-three formats. To do so, the player will have a series of simple attacks, combos based on combinations of those same attacks and special attacks that work as a part of a innovative at the time system of energy.</p>
+    <p>The Art of Fighting is also regarded as a pioneer with features such as an energy bar which is depleted by using special moves or taunts, changing textures on characters depending on the damage taken, slow motion on KO or varying zoom depending on the distance between characters. </p><\body>
 
 ---
 ### Developers
@@ -29,7 +27,8 @@
 **Aitor Luque**
 - Responsability: **Management**
 - Github: [Aitorlb7](https://github.com/Aitorlb7)
-
+---
+(Team photo goes here)
 ---
 ### Index
 1. [General Analysis](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/General-Analysis)
@@ -41,5 +40,5 @@
 
 
 
-(Team photo)
+
 
