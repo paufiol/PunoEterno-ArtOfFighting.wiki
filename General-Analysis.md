@@ -42,6 +42,6 @@ The resolution varied depending on the display's mode.
 Colorwise, it allowed up to 4096(12-bit) simultaneous colours on screen, out of a 65536(16-bit) colours palette.    
 
 The frame rate of this device was roughly 60Hz. This comes from the following calculation:
-(6MHz pixel clock / 384 px per scanline / 264 scanlines per frame)
+(6MHz pixel clock / 384 px per scanline / 264 scanlines per frame = 59.18Hz)
 
 The sprites range from 16x16px to 16x512px, and the NEO·GEO could handle up to 384 simultaneous sprites on screen, 96 of which could be refreshed with every given scanline. 
