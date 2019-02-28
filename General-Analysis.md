@@ -11,21 +11,37 @@ Multi Video System           |  Advanced Entertainment System
 The NEO·GEO was a powerful machine at the time, comparable even to contemporary high-end PCs, and with computing capabilities far above other consoles such as the SNES or Sega's Mega Drive.
 
 
-
+### Processors
 | Processing      | Device           | Speed (MHz)  |
 | ------------- |-------------| -----|
 | Main CPU    | Motorola 68000| 12|
 | Coprocessor      | Zilog Z80A   |  4 |
-| Sound Processor | Yamaha YM2610 |  //  |
+| Sound Processor | Yamaha YM2610 |  8 |
 | GPU | Custom Chipsets*     |  //  |
-*These chipsets 
 
+The entire system was sold as a 24-bit system (Having a 16-bit CPU + 8-bit CoProcessor).
+
+
+### Memory
 | Memory     | Config         | Size (KB)  |
 | ------------- |-------------| -----|
-| RAM    | 2x 32 | 64 |
+| 68000's RAM    | 2x 32 | 64 |
 | backup NVRAM      | 2x 32 | 64 |
+|Z80's RAM|2|2|
 | VRAM:            |
 | ------------- |-------------| -----|
 | Color RAM  | 2x 8 | 16 |
 | Video RAM  | 2x 32 | 64 |
 | Sprite RAM  | 2x 32 | 64 |
+
+### Display
+Resolution:
+The resolution varied depending on the display's mode. 
+320x224 in NTSC mode versus 320x256 in PAL mode. (4:3 screen ratio)
+
+Colorwise, it allowed up to 4096(12-bit) simultaneous colours on screen, out of a 65536(16-bit) colours palette.    
+
+The frame rate of this device was roughly 60Hz. This comes from the following calculation:
+(6MHz pixel clock / 384 px per scanline / 264 scanlines per frame)
+
+The sprites range from 16x16px to 16x512px, and the NEO·GEO could handle up to 384 simultaneous sprites on screen, 96 of which could be refreshed with every given scanline. 
