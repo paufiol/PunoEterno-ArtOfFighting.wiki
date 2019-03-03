@@ -1,5 +1,11 @@
 # Art of Fighting
 ![alt text](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/fbf0e537cad50b9826754945035f97e0f6d36c56/Art-of-Fighting-810x400.jpg?raw=true)
+
+
+in-game | Menu  
+:---:|:---:
+![in-game](http://www.techmynd.com/wp-content/uploads/2010/01/aof-2-1.jpg)  |  ![in-game](http://www.techmynd.com/wp-content/uploads/2010/01/aof-2-2.jpg)  
+
 ### Description
 
 <body>  <p>  The Art of Fighting is a 2D arcade fight game developed in 1992 by the japanese company SNK originally for their NEO·GEO system, being the second installment of a triology that started with Fatal Fury in 1991. </p>
