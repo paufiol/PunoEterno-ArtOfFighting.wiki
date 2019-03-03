@@ -10,6 +10,11 @@ Multi Video System           |  Advanced Entertainment System
 
 The NEO·GEO was a powerful machine at the time, comparable even to contemporary high-end PCs, and with computing capabilities far above other consoles such as the SNES or Sega's Mega Drive.
 
+
+![NEO·GEO Motherboard](http://i63.tinypic.com/a4vhja.jpg)
+Motherboard of the AES version.
+
+
 The entire system was sold as a 24-bit system (Having a 16-bit CPU + 8-bit CoProcessor). That being said, this combination is not as efficient as a 24-bit processor. 
 ### Processors
 | Processing      | Device           | Speed (MHz)  |
