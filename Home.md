@@ -8,6 +8,9 @@
 
 ---
 ### Developers
+
+![Our team](http://i66.tinypic.com/2hrllpu.jpg)
+
 **Carlos Puig**
 - Responsability: **QA**
 - Github: [minipuig666](https://github.com/minipuig666)
@@ -28,8 +31,9 @@
 - Responsability: **Management**
 - Github: [Aitorlb7](https://github.com/Aitorlb7)
 ---
-[Our team](http://i66.tinypic.com/2hrllpu.jpg)
----
+
+
+
 ### Index
 1. [General Analysis](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/General-Analysis)
 2. [Design](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design)
