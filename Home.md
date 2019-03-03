@@ -28,7 +28,7 @@
 - Responsability: **Management**
 - Github: [Aitorlb7](https://github.com/Aitorlb7)
 ---
-(Team photo goes here)
+[Our team](http://i66.tinypic.com/2hrllpu.jpg)
 ---
 ### Index
 1. [General Analysis](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/General-Analysis)
