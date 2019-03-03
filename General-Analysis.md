@@ -19,7 +19,7 @@ The entire system was sold as a 24-bit system (Having a 16-bit CPU + 8-bit CoPro
 | Sound Processor | Yamaha YM2610 |  8 |
 | GPU | Custom Chipsets*     |  //  |
 
-*These chipsets were made by SNK itself, and varied in the exact model depending on the revision and wheter it was AES or MVS. A comprehensive list of these chips can be found [here](http://furrtek.free.fr/noclass/neogeo/mvstech.txt)
+*These chipsets were made by SNK itself, and varied in the exact model depending on the revision and wheter it was AES or MVS. A comprehensive list of these chips can be found [here.](http://furrtek.free.fr/noclass/neogeo/mvstech.txt)
 
 
 ### Memory
@@ -41,3 +41,9 @@ The entire system was sold as a 24-bit system (Having a 16-bit CPU + 8-bit CoPro
 *The frame rate of this device was roughly 60Hz. This comes from the following calculation:
 (6MHz pixel clock / 384 px per scanline / 264 scanlines per frame = 59.18Hz)
 - **Sprites:** The sprites range from 16x16px to 16x512px, and the NEO·GEO could handle up to 384 simultaneous sprites on screen, 96 of which could be refreshed with every given scanline. 
+
+
+### Sources
+---
+* [Neo*Geo MVS Hardware Notes,
+ 2007, *Charles MacDonald*](http://furrtek.free.fr/noclass/neogeo/mvstech.txt)
