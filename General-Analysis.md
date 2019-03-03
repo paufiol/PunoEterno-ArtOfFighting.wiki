@@ -53,5 +53,7 @@ The entire system was sold as a 24-bit system (Having a 16-bit CPU + 8-bit CoPro
 
 ### Sources
 ---
-* [Neo*Geo MVS Hardware Notes,
+* [NEO·GEO MVS Hardware Notes,
  2007, *Charles MacDonald*](http://furrtek.free.fr/noclass/neogeo/mvstech.txt)
+
+* [NEO·GEO Development wiki](https://wiki.neogeodev.org/index.php?title=Main_Page)
