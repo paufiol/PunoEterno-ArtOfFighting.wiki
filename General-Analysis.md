@@ -1,11 +1,16 @@
 ## Genre
 ---
 Fighting games are a genre of games where the main focus is on one versus one matches against the AI or another player. The objective is to deplete the opponent's health bar to 0,using simple attacks or combinations of attacks(combos).
-Fighting games have many recognizable features shared between them. Character roster is one of them, contain many distinctive characters with their own and unique appearance and moveset. The user interface in this kind of games feels very unique of this genre, it’s polished and clear in order to give the player all the information quick and simple.
-Gameplay mechanics are also a feature most of fighting game share, each one of them with their own style but with a similar structure. One of the most important mechanics are the combos and special moves which through a chain of specified buttons you can unleash a combination of attacks or a unique and powerful attack. 
+Fighting games have many recognizable features shared between them. Character roster is one of them, contain many distinctive characters with their own and unique appearance and moveset. 
+
+![Character Roster](https://www.fightersgeneration.com/games/1-aof.gif) 
+*Character Roster.*
+
+The user interface in this kind of games feels very unique of this genre, it’s polished and clear in order to give the player all the information quick and simple.
+Gameplay mechanics are also a feature most of fighting games share, each one of them with their own style but with a similar structure. One of the most important mechanics are the combos and special moves which through a chain of specified buttons you can unleash a combination of attacks or a unique and powerful attack. 
 These moves give the characters their own unique playstyle and make them stand out from each other.
 
-![](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwiAzOn_7ujgAhWC1eAKHfmKBtEQjRx6BAgBEAU&url=http%3A%2F%2Fwww.emulanium.com%2Fespanol%2Fneogeo%2FArt_of_Fighting.html&psig=AOvVaw1cBwc0XNqOdL6K0L6Z68ZE&ust=1551801897268096)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxhEiAHGM9-cIJdKpbBI6D67q-dbhu0ucBNu0gLeK9XRwwnj7KHQ)
 
 ## Tecnical specifications
 ---
