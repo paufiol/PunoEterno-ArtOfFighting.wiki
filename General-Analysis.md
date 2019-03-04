@@ -19,12 +19,14 @@ Fatal Fury was released in December of 1991 and developed by SNK, it would be th
 The history takes place in Southtown, along the years the city lived in a glorious state until a young man called Geese related with “organized crime” got to the city with his band turning it in a few years into the most dangerous city in the world. 
 
 After losing his father on the fight against Geese, now the two brothers Terry and Andy Bogard with the help of his friend Joe Higashi are ready to take him down and return the peace to the people of the city.
+
 ![Fatal Fury](https://torrentsgames.org/wp-content/uploads/2017/04/ACA-NEOGEO-FATAL-FURY-Switch.jpg
 )
 
 ### Street Fighter
 The sequel of Street Fighter developed by Capcom made his first appearance in 1991 for the “arcade” machines and only a year later it came to the Super Nintendo.
 Initially it had an eight character roster in order to fulfil his purpose, which was switching from the typical player versus AI to the player versus player.
+
 ![Roster](https://cdn.hobbyconsolas.com/sites/navi.axelspringer.es/public/media/image/2016/02/564518-street-fighter-ii-analisis-retro.jpg)
 
 Each player had his back history and nationality and along with his detailed graphics and simple yet polished mechanics it became a huge success changing the videogame industry, popularizing the fighting genre and making it a model to follow for all those fighting games to come.
