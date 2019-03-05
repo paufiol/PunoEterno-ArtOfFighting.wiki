@@ -95,7 +95,11 @@ The entire system was sold as a 24-bit system (Having a 16-bit CPU + 8-bit CoPro
 - **Sprites:** The sprites range from 16x16px to 16x512px, and the NEO·GEO could handle up to 384 simultaneous sprites on screen, 96 of which could be refreshed with every given scanline. 
 
 ## History
-Art of Fighting was originally developed by SNK, following the Fatal Fury series and being set in the same fictional universe. It was released in 1992 for Neo Geo systems although it wasn’t until 1994 that a version for Sega Megadrive came out to the market.
+Art of Fighting was originally developed by SNK, following the Fatal Fury series and being set in the same fictional universe. 
+
+<img src="https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/General%20analysis/snk-png-3.png?raw=true" alt="In game" width="400"/>
+
+It was released in 1992 for Neo Geo systems although it wasn’t until 1994 that a version for Sega Megadrive came out to the market.
 
 <img src="https://i.etsystatic.com/12910268/r/il/c317dc/1261269582/il_570xN.1261269582_podh.jpg" alt="In game" width="350"/>
 
