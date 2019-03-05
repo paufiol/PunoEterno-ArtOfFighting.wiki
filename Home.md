@@ -4,7 +4,7 @@
 
 In-game | Menu  
 :---:|:---:
-![In-game](https://ip2.i.lithium.com/bebe7ded81580ea01887c5eadcaa2c3eee00a3c2/687474703a2f2f7777772e6e696e74656e646f776f726c647265706f72742e636f6d2f6d656469612f31313632372f312f3133382e6a7067)  |  ![In-game](http://www.techmynd.com/wp-content/uploads/2010/01/aof-2-2.jpg)  
+![In-game](https://www.mobygames.com/images/shots/l/114170-art-of-fighting-neo-geo-screenshot-ryo-vs-mr-big-2.png)  |  ![Menu](http://images.nintendolife.com/screenshots/12841/large.jpg)  
 
 ### Description
 
@@ -15,7 +15,9 @@ In-game | Menu
 ---
 ### Developers
 
-![Our team](http://i66.tinypic.com/2hrllpu.jpg)
+
+<img src="http://i66.tinypic.com/2hrllpu.jpg" alt="Our Team" width="800"/>
+
 
 **Carlos Puig**
 - Responsability: **QA**
