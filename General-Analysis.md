@@ -1,3 +1,5 @@
+[Genre](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/General-Analysis/_edit#genre)
+
 ## Genre
 ---
 Fighting games are a genre of games where the main focus is on one versus one matches against the AI or another player. The objective is to deplete the opponent's health bar to 0,using simple attacks or combinations of attacks(combos).
@@ -21,8 +23,9 @@ The history takes place in Southtown, along the years the city lived in a glorio
 
 After losing his father on the fight against Geese, now the two brothers Terry and Andy Bogard with the help of his friend Joe Higashi are ready to take him down and return the peace to the people of the city.
 
-![Fatal Fury](https://torrentsgames.org/wp-content/uploads/2017/04/ACA-NEOGEO-FATAL-FURY-Switch.jpg
-)
+
+<img src="https://torrentsgames.org/wp-content/uploads/2017/04/ACA-NEOGEO-FATAL-FURY-Switch.jpg" alt="Fatal Fury" width="500"/>
+
 
 ### Street Fighter
 The sequel of Street Fighter developed by Capcom made his first appearance in 1991 for the “arcade” machines and only a year later it came to the Super Nintendo.
@@ -82,6 +85,13 @@ The entire system was sold as a 24-bit system (Having a 16-bit CPU + 8-bit CoPro
 *The frame rate of this device was roughly 60Hz. This comes from the following calculation:
 (6MHz pixel clock / 384 px per scanline / 264 scanlines per frame = 59.18Hz)
 - **Sprites:** The sprites range from 16x16px to 16x512px, and the NEO·GEO could handle up to 384 simultaneous sprites on screen, 96 of which could be refreshed with every given scanline. 
+
+## History
+Art of Fighting was originally developed by SNK, following the Fatal Fury series and being set in the same fictional universe. It was released in 1992 for Neo Geo systems although it wasn’t until 1994 that a version for Sega Megadrive came out to the market.
+
+![Neo Geo](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Neo_Geo_full_on.png/200px-Neo_Geo_full_on.png)
+
+Art of fighting was followed by two sequels: Art of Fighting 2 released in 1992 with more playable characters and a remarkable improvement in the graphic section and The Path of the Warrior: Art of Fighting 3 released in 1996 with even more playable characters and giving less emphasis on the history.
 
 
 ### Sources
