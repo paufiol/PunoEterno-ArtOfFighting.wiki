@@ -95,15 +95,19 @@ The entire system was sold as a 24-bit system (Having a 16-bit CPU + 8-bit CoPro
 - **Sprites:** The sprites range from 16x16px to 16x512px, and the NEO·GEO could handle up to 384 simultaneous sprites on screen, 96 of which could be refreshed with every given scanline. 
 
 ## History
-Art of Fighting was originally developed by SNK, following the Fatal Fury series and being set in the same fictional universe. 
+Art of Fighting was originally developed by SNK most well-known for the creation of the Neo-Geo arcade system. Originally SNK was founded in 1978 going through its golden era in the early 1990s to the unfortunate bankruptcy in 2001, although recently emerged again under the name of SNK Playmore. 
 
 <img src="https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/General%20analysis/snk-png-3.png?raw=true" alt="In game" width="400"/>
-
-It was released in 1992 for Neo Geo systems although it wasn’t until 1994 that a version for Sega Megadrive came out to the market.
-
 <img src="https://i.etsystatic.com/12910268/r/il/c317dc/1261269582/il_570xN.1261269582_podh.jpg" alt="In game" width="350"/>
 
 *Neo Geo.*
+
+Art of Fighting was the following game to the Fatal Fury series and set his history in the same fictional universe. It was released in 1992 for Neo Geo systems although it wasn’t until 1994 that a version for Sega Megadrive came out to the market.
+
+
+
+Unlike other fighting games, Art of Fighting had two meters, one designated for vitality and the other for spirit. The spirit bar was used to gauge how many special moves you could use in a fight.
+It was also the first ever to implement scaling and zooming in a battle. If you walked away from your opponent, the camera would zoom out, giving you a wider view of the battle.
 
 Art of fighting was followed by two sequels: Art of Fighting 2 released in 1992 with more playable characters and a remarkable improvement in the graphic section and The Path of the Warrior: Art of Fighting 3 released in 1996 with even more playable characters and giving less emphasis on the history.
 
