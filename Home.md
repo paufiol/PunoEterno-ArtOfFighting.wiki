@@ -4,7 +4,7 @@
 
 In-game | Menu  
 :---:|:---:
-![In-game](https://www.mobygames.com/images/shots/l/114170-art-of-fighting-neo-geo-screenshot-ryo-vs-mr-big-2.png)  |  ![Menu](http://images.nintendolife.com/screenshots/12841/large.jpg)  
+![In-game](https://www.mobygames.com/images/shots/l/114170-art-of-fighting-neo-geo-screenshot-ryo-vs-mr-big-2.png)  |  ![Splash Screen](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Home/Spash.png?raw=true)  
 
 ### Description
 
