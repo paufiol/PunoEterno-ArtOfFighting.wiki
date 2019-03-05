@@ -1,12 +1,17 @@
-(Aquí un índice)
+1. [Narrative Structure](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design/_edit#narrative-structure)
+2. [Level Analysis](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design/_edit#level-analysis)
+3. [Gameplay](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design/_edit#level-analysis)
 
 # Narrative structure
 
-(Aquí un otro)
+1.1 [Main Characters](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design/_edit#level-analysis)
+
+1.2 [VS. Characters](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design/_edit#level-analysis)
 
 ## Main Characters
 
-These characters are also playable in History Mode and Vs. Mode
+These characters are also playable in History Mode and Vs. Mode.
+
 | Character | Name | Information |
 | :---: | :---: | :---: |
 |![](https://vignette.wikia.nocookie.net/snk/images/c/c6/Ryoaof.gif/revision/latest?cb=20100411130528) | Ryo Sakazaki | Is one of Takuma Sakazaki's siblings, and big brother of Yuri Sakazaki, who is kidnapped by Mr. Big. He began his training in martial arts at an early age and now have to rescue his sister.  | 
@@ -15,6 +20,13 @@ These characters are also playable in History Mode and Vs. Mode
 
 ## VS. Characters
 
+These characters are the enemies of History Mode and are only playable in Player vs Player Mode.
+
+| Character | Name | Information |
+| :---: | :---: | :---: |
+| ![](https://vignette.wikia.nocookie.net/snk/images/1/12/Ryuhakuaof.gif/revision/latest?cb=20100414155532) | Ryuhaku Todoh |  Todoh is the creator and main teacher of Todoh style Kobudo,  had a long standing rivalry with Kyokugenryu school of Karate. In his quest to find his abducted younger sister, Yuri, Ryo Sakazaki blatantly attacked Todoh at his school and fought him to interrogate him about the whereabouts of his sister. |
+| ![](https://vignette.wikia.nocookie.net/snk/images/2/21/Aof1jack.gif/revision/latest?cb=20111209050511) | Jack Turner | Jack Turner is a member of Mr. Big's syndicate, and a developer of his own fighting style. After a fight with Ryo and Robert at Mac's Bar, Jack claims that he saw Yuri was taken to Chinatown.  |
+| ![](https://vignette.wikia.nocookie.net/snk/images/b/b4/Leeaof.gif/revision/latest?cb=20140929144742) | Lee Pai Long | Lee is a master of Chinese medicine and Chinese martial arts, the latter of which is dubbed as "a gentle yet destructive" art. During Ryo Sakazaki and Robert Garcia's adventure to save Yuri, they fought and beat Lee in Chinatown. |
 
 # Level analysis
 
