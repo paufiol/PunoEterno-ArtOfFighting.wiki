@@ -2,9 +2,9 @@
 ![alt text](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/fbf0e537cad50b9826754945035f97e0f6d36c56/Art-of-Fighting-810x400.jpg?raw=true)
 
 
-in-game | Menu  
+In-game | Menu  
 :---:|:---:
-![in-game](http://www.techmynd.com/wp-content/uploads/2010/01/aof-2-1.jpg)  |  ![in-game](http://www.techmynd.com/wp-content/uploads/2010/01/aof-2-2.jpg)  
+![In-game](https://ip2.i.lithium.com/bebe7ded81580ea01887c5eadcaa2c3eee00a3c2/687474703a2f2f7777772e6e696e74656e646f776f726c647265706f72742e636f6d2f6d656469612f31313632372f312f3133382e6a7067)  |  ![In-game](http://www.techmynd.com/wp-content/uploads/2010/01/aof-2-2.jpg)  
 
 ### Description
 
