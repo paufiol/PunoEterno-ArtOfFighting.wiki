@@ -27,6 +27,11 @@ These characters are the enemies of History Mode and are only playable in Player
 | ![](https://vignette.wikia.nocookie.net/snk/images/1/12/Ryuhakuaof.gif/revision/latest?cb=20100414155532) | Ryuhaku Todoh |  Todoh is the creator and main teacher of Todoh style Kobudo,  had a long standing rivalry with Kyokugenryu school of Karate. In his quest to find his abducted younger sister, Yuri, Ryo Sakazaki blatantly attacked Todoh at his school and fought him to interrogate him about the whereabouts of his sister. |
 | ![](https://vignette.wikia.nocookie.net/snk/images/2/21/Aof1jack.gif/revision/latest?cb=20111209050511) | Jack Turner | Jack Turner is a member of Mr. Big's syndicate, and a developer of his own fighting style. After a fight with Ryo and Robert at Mac's Bar, Jack claims that he saw Yuri was taken to Chinatown.  |
 | ![](https://vignette.wikia.nocookie.net/snk/images/b/b4/Leeaof.gif/revision/latest?cb=20140929144742) | Lee Pai Long | Lee is a master of Chinese medicine and Chinese martial arts, the latter of which is dubbed as "a gentle yet destructive" art. During Ryo Sakazaki and Robert Garcia's adventure to save Yuri, they fought and beat Lee in Chinatown. |
+| ![](https://vignette.wikia.nocookie.net/snk/images/b/b1/Kingaof.gif/revision/latest?cb=20100331023651) | King | She hide her true identity and she made efforts to portray herself as a man to defend herself from the dangers of Shouthtown. Her secret is exposed when she is defeated by Ryo Sakazaki and King agrees to help him save his sister and guides Ryo and Robert to Mr. Big's hideout. |
+| ![]() | Mickey Rogers |  |
+| ![]() | John Crawley |  |
+| ![]() | Mr. Big |  |
+| ![]() | Mr. Karate |  |
 
 # Level analysis
 
