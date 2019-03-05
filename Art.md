@@ -4,6 +4,10 @@
 ---
    The overall feeling of the game is eye-catching, with very exaggerated animations to make up for the lack of smooth transition between them, giving to the game dynamism and a feel of action. The history, as simple as it is, helps justify the acts of our protagonists while creating evil characters for the players to fight. 
 
+<img src="https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Art/art-of-fighting-criticsight-poster-2_q9zn.jpg?raw=true" alt="Concept" width="400" />
+
    Art of fighting revolves essentially around karate and martial arts, and combat-wise is the main source of inspiration. The other main inspiration would be modern-day Japan, by showing different social-strates as you fight more influential enemies. We also have to keep in mind how it starts in a dojo, thus starting from an old place and into a more modern scenario, given a sense of evolution as the player advances over the levels.   
 
    The game itself, as it uses 16-bit spriting goes for the traditional drawn sprites (versus downscaled images). In order to be eye-catching, the saturation values for most of the colors are very high, and exploiting the NEO·GEO’s color handling uses a very varied palette. It is also important to mention that a strong style of shading is used, both to help imitate volume and emphasising the character’s muscularity. 
+
+<img src="https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Art/ART1.jpg?raw=true" alt="Concept" width="500" />
