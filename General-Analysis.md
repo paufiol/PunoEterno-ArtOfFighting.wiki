@@ -3,8 +3,9 @@
 Fighting games are a genre of games where the main focus is on one versus one matches against the AI or another player. The objective is to deplete the opponent's health bar to 0,using simple attacks or combinations of attacks(combos).
 Fighting games have many recognizable features shared between them. Character roster is one of them, contain many distinctive characters with their own and unique appearance and moveset. 
 
-![Character Roster](https://www.fightersgeneration.com/games/1-aof.gif) 
-*Character Roster.*
+Character Roster |
+:---:|
+![Character Roster](https://www.fightersgeneration.com/games/1-aof.gif)
 
 The user interface in this kind of games feels very unique of this genre, it’s polished and clear in order to give the player all the information quick and simple.
 Gameplay mechanics are also a feature most of fighting games share, each one of them with their own style but with a similar structure. One of the most important mechanics are the combos and special moves which through a chain of specified buttons you can unleash a combination of attacks or a unique and powerful attack. 
