@@ -1,6 +1,3 @@
-[Genre](/Genre/)
-
-
 ## Genre
 ---
 Fighting games are a genre of games where the main focus is on one versus one matches against the AI or another player. The objective is to deplete the opponent's health bar to 0,using simple attacks or combinations of attacks(combos).
