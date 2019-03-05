@@ -1,4 +1,4 @@
-[Genre](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/General-Analysis/_edit#genre)
+[Genre](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/General-Analysis#genre)
 
 ## Genre
 ---
