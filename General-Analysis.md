@@ -5,15 +5,18 @@
 Fighting games are a genre of games where the main focus is on one versus one matches against the AI or another player. The objective is to deplete the opponent's health bar to 0,using simple attacks or combinations of attacks(combos).
 Fighting games have many recognizable features shared between them. Character roster is one of them, contain many distinctive characters with their own and unique appearance and moveset. 
 
-Character Roster |
-:---:|
 ![Character Roster](https://www.fightersgeneration.com/games/1-aof.gif)
+
+*Character Roster.*
 
 The user interface in this kind of games feels very unique of this genre, it’s polished and clear in order to give the player all the information quick and simple.
 Gameplay mechanics are also a feature most of fighting games share, each one of them with their own style but with a similar structure. One of the most important mechanics are the combos and special moves which through a chain of specified buttons you can unleash a combination of attacks or a unique and powerful attack. 
 These moves give the characters their own unique playstyle and make them stand out from each other.
 
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxhEiAHGM9-cIJdKpbBI6D67q-dbhu0ucBNu0gLeK9XRwwnj7KHQ)
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxhEiAHGM9-cIJdKpbBI6D67q-dbhu0ucBNu0gLeK9XRwwnj7KHQ" alt="In game" width="350"/>
+
+*In Game Screenshot.*
+
 ## Similar Games
 ---
 ### Fatal fury
@@ -26,17 +29,21 @@ After losing his father on the fight against Geese, now the two brothers Terry a
 
 <img src="https://torrentsgames.org/wp-content/uploads/2017/04/ACA-NEOGEO-FATAL-FURY-Switch.jpg" alt="Fatal Fury" width="500"/>
 
+*Fatal Fury Screenshot.*
 
 ### Street Fighter
 The sequel of Street Fighter developed by Capcom made his first appearance in 1991 for the “arcade” machines and only a year later it came to the Super Nintendo.
 Initially it had an eight character roster in order to fulfil his purpose, which was switching from the typical player versus AI to the player versus player.
 
-![Roster](https://cdn.hobbyconsolas.com/sites/navi.axelspringer.es/public/media/image/2016/02/564518-street-fighter-ii-analisis-retro.jpg)
+<img src="https://cdn.hobbyconsolas.com/sites/navi.axelspringer.es/public/media/image/2016/02/564518-street-fighter-ii-analisis-retro.jpg" alt="Street Fighter 2" width="500"/>
+
+*Street Fighter 2 Character Roster.*
 
 Each player had his back history and nationality and along with his detailed graphics and simple yet polished mechanics it became a huge success changing the videogame industry, popularizing the fighting genre and making it a model to follow for all those fighting games to come.
 
-![In game](https://cdn.hobbyconsolas.com/sites/navi.axelspringer.es/public/media/image/2016/02/564516-street-fighter-ii-analisis-retro.jpg)
+<img src="https://cdn.hobbyconsolas.com/sites/navi.axelspringer.es/public/media/image/2016/02/564516-street-fighter-ii-analisis-retro.jpg" alt="Street Fighter 2" width="500"/>
 
+*Street Fighter 2 Screenshot.*
 ## Tecnical specifications
 ---
 
@@ -50,8 +57,9 @@ Multi Video System           |  Advanced Entertainment System
 The NEO·GEO was a powerful machine at the time, comparable even to contemporary high-end PCs, and with computing capabilities far above other consoles such as the SNES or Sega's Mega Drive.
 
 
-![NEO·GEO Motherboard](http://i63.tinypic.com/a4vhja.jpg)
-Motherboard of the AES version.
+<img src="http://i63.tinypic.com/a4vhja.jpg" alt="Street Fighter 2" width="500"/>
+
+*Motherboard of the AES version.*
 
 
 The entire system was sold as a 24-bit system (Having a 16-bit CPU + 8-bit CoProcessor). That being said, this combination is not as efficient as a 24-bit processor. 
@@ -89,7 +97,9 @@ The entire system was sold as a 24-bit system (Having a 16-bit CPU + 8-bit CoPro
 ## History
 Art of Fighting was originally developed by SNK, following the Fatal Fury series and being set in the same fictional universe. It was released in 1992 for Neo Geo systems although it wasn’t until 1994 that a version for Sega Megadrive came out to the market.
 
-![Neo Geo](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Neo_Geo_full_on.png/200px-Neo_Geo_full_on.png)
+<img src="https://i.etsystatic.com/12910268/r/il/c317dc/1261269582/il_570xN.1261269582_podh.jpg" alt="In game" width="350"/>
+
+*Neo Geo.*
 
 Art of fighting was followed by two sequels: Art of Fighting 2 released in 1992 with more playable characters and a remarkable improvement in the graphic section and The Path of the Warrior: Art of Fighting 3 released in 1996 with even more playable characters and giving less emphasis on the history.
 
