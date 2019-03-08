@@ -53,18 +53,83 @@ The following moves can be performed by all characters.
 
 | Input | Action Performed |
 |:---:|:---:|
-| A | Weak Punch |
-| A or B (Hold) | Restore Spirits |
-| B | Weak Kick |
-| D | Taunt |
-| C + A | Hook Punch |
-| C + B | Shin Kick |
-| C + (Right/Left) | Throw (Only if the character can **Throw**)|
-|C + Air | Walljump (Only if its close to the wall and the character can **Walljump**)|
+| ![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | Weak Punch |
+| ![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png)  or ![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png)  (Hold) | Restore Spirits |
+| ![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | Weak Kick |
+| ![D](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/D.png) | Taunt |
+| ![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png) +  ![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | Weak Punch | Hook Punch |
+| ![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png) + ![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | Shin Kick |
+| ![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png) + (![RIGHT](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)/![LEFT](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Left.png)) | Throw (Only if the character can **Throw**)|
+| ![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png) +  ![Air](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Air.png) | Walljump (Only if its close to the wall and the character can **Walljump**)|
 
 ### Jack Turner
-| Input | Name | Spirit |
+INSERTAR FOTO PERSONAJE
+| Name | Input | Spirit |
 |:---:|:---:|:---:|
-|  |  |  |
+| Super Drop Kick |  | 20% |
+| Slide Kick | | 20%|
+| Knuckle Pad |  | 20% |
+| Sliding Knee|  | 0% |
+
+**Can Throw:** Yes
+**Can Walljump:** No
+
+### John Crawley
+INSERTAR FOTO PERSONAJE
+| Name | Input | Spirit |
+|:---:|:---:|:---:|
+| Mega Smash |  | 20% |
+| Overdrive Kick | | 20%|
+| Knuckle Pad |  | 20% |
+
+**Can Throw:** No
+**Can Walljump:** Yes
+
+### King
+INSERTAR FOTO PERSONAJE
+| Name | Input | Spirit |
+|:---:|:---:|:---:|
+| Venom Strike |  | 20% |
+| Gale Kick | | 20%|
+| 2-Layer Flying Kick|  | 25% |
+
+**Can Throw:** No
+**Can Walljump:** Yes
+
+### Lee Pai Long
+INSERTAR FOTO PERSONAJE
+| Name | Input | Spirit |
+|:---:|:---:|:---:|
+| Tetsu no Tsume High |  | 20% |
+| Testsu no Tsume Low | | 20%|
+| Hyakuretsu Kyaku |  | 20% |
+| Hyakuretsu Ken |  | 40% |
+
+**Can Throw:** No
+**Can Walljump:** Yes
+
+### Mickey Rogers
+INSERTAR FOTO PERSONAJE
+| Name | Input | Spirit |
+|:---:|:---:|:---:|
+| Punch Through |  | 20% |
+| Ducking Punch | | 20%|
+| Burning Upper |  | 20% |
+| Rolling Upper |  | 40% |
+
+**Can Throw:** No
+**Can Walljump:** No
+
+### Mr.Big
+
+INSERTAR FOTO PERSONAJE
+
+| Name | Input | Spirit |
+|:---:|:---:|:---:|
+| Ground Blaster |  | 20% |
+| Cross Diving | | 15% |
+
+**Can Throw:** No
+**Can Walljump:** No
 
 <body></body>
