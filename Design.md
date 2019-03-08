@@ -46,4 +46,25 @@ These characters are the enemies of History Mode controlled by the CPU and are o
 
 ## Controls 
 ---
+
+### Basic Moves
+
+The following moves can be performed by all characters.
+
+| Input | Action Performed |
+|:---:|:---:|
+| A | Weak Punch |
+| A or B (Hold) | Restore Spirits |
+| B | Weak Kick |
+| D | Taunt |
+| C + A | Hook Punch |
+| C + B | Shin Kick |
+| C + (Right/Left) | Throw (Only if the character can **Throw**)|
+|C + Air | Walljump (Only if its close to the wall and the character can **Walljump**)|
+
+### Jack Turner
+| Input | Name | Spirit |
+|:---:|:---:|:---:|
+|  |  |  |
+
 <body></body>
