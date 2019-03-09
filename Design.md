@@ -62,6 +62,10 @@ The following moves can be performed by all characters.
 | ![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png) + (![RIGHT](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)/![LEFT](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Left.png)) | Throw (Only if the character can **Throw**)|
 | ![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png) +  ![Air](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Air.png) | Walljump (Only if its close to the wall and the character can **Walljump**)|
 
+**Super**-Moves can only be performed in Single-Player mode after learning them in the Bonus-Game.
+
+**Desperation**-Moves can only be performed  when the lifebar is flashing (<20% health points).
+
 ### Jack Turner
 INSERTAR FOTO PERSONAJE
 
@@ -157,8 +161,52 @@ INSERTAR FOTO PERSONAJE
 | **Super** Haoh Shoukou Ken | ![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![Hcf](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Hcf.png) | 75% | |
 | **Desperation** Ryuko Ranbu | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png) Then ![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 75% | |
 
+**Can Throw:** Yes(Kubi Kiri Nage)
+
+**Can Walljump:** Yes
+
+### Ryo Sakazaki
+INSERTAR FOTO PERSONAJE
+
+| Name | Input | Spirit | Animation |
+|:---:|:---:|:---:|:---:|
+| Ko'ou Ken | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 20% | |
+| Kohou |![Dp](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Dp.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 0% | |
+| Hien Shippuu Kyaku | ![CDb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/CDb.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 25% | |
+| Zan Retsu Ken | ![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![Left](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Left.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png) | 50% | |
+| **Super** Haoh Shoukou Ken | ![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![Hcf](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Hcf.png) | 75% | |
+| **Desperation** Ryuko Ranbu | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png) Then ![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 75% | |
+
+**Can Throw:** Yes(Tomoe Nage)
+
+**Can Walljump:** Yes
+
+### Ryuhaku Todoh
+INSERTAR FOTO PERSONAJE
+
+| Name | Input | Spirit | Animation |
+|:---:|:---:|:---:|:---:|
+| Ground Blaster | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 20% | |
+
+
 **Can Throw:** No
 
-**Can Walljump:** No
+**Can Walljump:** Yes
+
+### Mr.Karate
+INSERTAR FOTO PERSONAJE
+
+| Name | Input | Spirit | Animation |
+|:---:|:---:|:---:|:---:|
+| Ko'ou Ken | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 15% | |
+| Kohou |![Dp](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Dp.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 0% | |
+| Hien Shippuu Kyaku | ![CDb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/CDb.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 15% | |
+| Zan Retsu Ken | ![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![Left](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Left.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png) | 15% | |
+| Haoh Shoukou Ken | ![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![Hcf](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Hcf.png) | 35% | |
+
+
+**Can Throw:** Yes(Tomoe Nage)
+
+**Can Walljump:** Yes
 
 <body></body>
