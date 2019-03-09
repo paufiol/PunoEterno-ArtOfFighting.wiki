@@ -64,72 +64,101 @@ The following moves can be performed by all characters.
 
 ### Jack Turner
 INSERTAR FOTO PERSONAJE
-| Name | Input | Spirit |
-|:---:|:---:|:---:|
-| Super Drop Kick |  | 20% |
-| Slide Kick | | 20%|
-| Knuckle Pad |  | 20% |
-| Sliding Knee|  | 0% |
 
-**Can Throw:** Yes
+| Name | Input | Spirit | Animation |
+|:---:|:---:|:---:|:---:|
+| Super Drop Kick | ![CDb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/CDb.png)+ ![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 20% | |
+| Slide Kick | ![Qcf](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcf.png) + ![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 20% | |
+| Knuckle Pad | ![Qcf](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcf.png) + ![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png)  | 20% | |
+| Sliding Knee | ![Qcf](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcf.png) + ![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png)  | 0% | |
+
+**Can Throw:** Yes (Bodyslam)
+
 **Can Walljump:** No
 
 ### John Crawley
 INSERTAR FOTO PERSONAJE
-| Name | Input | Spirit |
-|:---:|:---:|:---:|
-| Mega Smash |  | 20% |
-| Overdrive Kick | | 20%|
-| Knuckle Pad |  | 20% |
+
+| Name | Input | Spirit | Animation |
+|:---:|:---:|:---:|:---:|
+| Mega Smash |  ![Qcf](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcf.png) + ![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 20% | |
+| Overdrive Kick |  ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png) + ![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 20%| |
+| Flying Attack | ![CDb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/CDb.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 20% | |
 
 **Can Throw:** No
+
 **Can Walljump:** Yes
 
 ### King
 INSERTAR FOTO PERSONAJE
-| Name | Input | Spirit |
-|:---:|:---:|:---:|
-| Venom Strike |  | 20% |
-| Gale Kick | | 20%|
-| 2-Layer Flying Kick|  | 25% |
+
+| Name | Input | Spirit | Animation |
+|:---:|:---:|:---:|:---:|
+| Venom Strike | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png) + ![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 20% | |
+| Gale Kick | ![Qcf](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcf.png) + ![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 20% | |
+| 2-Layer Flying Kick| ![CDb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/CDb.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 25% | |
 
 **Can Throw:** No
+
 **Can Walljump:** Yes
 
 ### Lee Pai Long
 INSERTAR FOTO PERSONAJE
-| Name | Input | Spirit |
-|:---:|:---:|:---:|
-| Tetsu no Tsume High |  | 20% |
-| Testsu no Tsume Low | | 20%|
-| Hyakuretsu Kyaku |  | 20% |
-| Hyakuretsu Ken |  | 40% |
+
+| Name | Input | Spirit | Animation |
+|:---:|:---:|:---:|:---:|
+| Tetsu no Tsume High | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png) + ![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 20% | |
+| Testsu no Tsume Low | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png) + ![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 20%| |
+| Hyakuretsu Kyaku | ![CDb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/CDb.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png)  | 20% | |
+| Hyakuretsu Ken | ![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![Left](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Left.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png)| 40% | |
 
 **Can Throw:** No
+
 **Can Walljump:** Yes
 
 ### Mickey Rogers
 INSERTAR FOTO PERSONAJE
-| Name | Input | Spirit |
-|:---:|:---:|:---:|
-| Punch Through |  | 20% |
-| Ducking Punch | | 20%|
-| Burning Upper |  | 20% |
-| Rolling Upper |  | 40% |
+
+| Name | Input | Spirit | Animation |
+|:---:|:---:|:---:|:---:|
+| Punch Through | ![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png)(while dashing) | 0% | |
+| Ducking Punch | ![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png)(while dashing) | 0% | |
+| Burning Upper | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 20% | |
+| Rolling Upper | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 20% | |
 
 **Can Throw:** No
+
 **Can Walljump:** No
 
 ### Mr.Big
 
 INSERTAR FOTO PERSONAJE
 
-| Name | Input | Spirit |
-|:---:|:---:|:---:|
-| Ground Blaster |  | 20% |
-| Cross Diving | | 15% |
+| Name | Input | Spirit | Animation |
+|:---:|:---:|:---:|:---:|
+| Ground Blaster | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 20% | |
+| Cross Diving | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![UR](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/UR.png)+![Up](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Up.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 15% | |
 
 **Can Throw:** No
+
+**Can Walljump:** No
+
+**Note:** Mr.Big cannot jump.
+
+### Robert Garcia
+INSERTAR FOTO PERSONAJE
+
+| Name | Input | Spirit | Animation |
+|:---:|:---:|:---:|:---:|
+| Ryu Geki Ken | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 20% | |
+| Ryuuga |![Dp](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Dp.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 0% | |
+| Hien Shippuu Kyaku | ![CDb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/CDb.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 25% | |
+| Genreikyaku | ![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![Left](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Left.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png) | 50% | |
+| **Super** Haoh Shoukou Ken | ![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![Hcf](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Hcf.png) | 75% | |
+| **Desperation** Ryuko Ranbu | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png) Then ![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 75% | |
+
+**Can Throw:** No
+
 **Can Walljump:** No
 
 <body></body>
