@@ -42,7 +42,22 @@ These characters are the enemies of History Mode controlled by the CPU and are o
 
 # Gameplay 
 ---
-<body></body>
+The player’s objective is to either knock out the opponent or have more health points when the round’s timer goes off. Each match consists on best of three rounds, lasting . To do so, the player must attack its foe by using the controls listed below while moving in a 2D space (right, left, up, down, and all their diagonals, for a total of 8 directions). The game can be played using only simple moves, but by doing so the player handicaps itself and makes the experience significantly more boring. That is because combos, albeit complex, feel more rewarding. To use these attacks, the user has to spend ki (energy) from its bar.
+
+
+There are a few of points that the team has assessed as key for our version of the game to resemble as much as we can the original game. These things are the following: having a good timing on attacks and knowing what animations override others and for how long lock the characters in position, timing invulnerability times and having a good understanding of the shape and size of all combo’s hitboxes and their behaviour. The most vital point we perceive is getting the combos to enter smoothly and for the proper duration, in frames. In our case, getting right all the durations and hitboxes of attacks will be key for the overall feel of the game, especially when it comes to the joystick input, as it uses rapid successions of inputs reading from an 8-way joystick to create circular movements. 
+
+## Minigames
+---
+Albeit the core of the games are the fights, in the singleplayer history mode 3 minigames exist. 
+
+![Minigames](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Minigames/minigames.png)
++ **Bottle cut:** The user must stop a bar that automatically fills while trying to have the bar as full as possible. Grants additional energy for the rest of the campaign.
+![Bottle Cut](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Minigames/minigamebottles.png) 
++ **Ice pillar smash:** The user must fill the bar by repeatedly smashing the A button before time is over. Grants additional strength for the rest of the campaign. 
+![Ice pillar smash](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Minigames/minigameice.png)
++ **“Haow-Ken” Practice:** The user must use their special combo five times before the time is up. Allows the use of said attack in-fight for the rest of the campaign.
+![Haow-Ken Practice](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Minigames/minigamedeathblow.png)
 
 ## Controls 
 ---
