@@ -53,7 +53,7 @@ Albeit the core of the games are the fights, in the singleplayer history mode 3 
 
 ![Minigames](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Minigames/minigames.png)
 + **Bottle cut:** The user must stop a bar that automatically fills while trying to have the bar as full as possible. Grants additional energy for the rest of the campaign.
-![Bottle Cut](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Minigames/minigamebottles.png) 
+![Bottle Cut](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Minigames/mingamebottles.png?raw=true) 
 + **Ice pillar smash:** The user must fill the bar by repeatedly smashing the A button before time is over. Grants additional strength for the rest of the campaign. 
 ![Ice pillar smash](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Minigames/minigameice.png)
 + **“Haow-Ken” Practice:** The user must use their special combo five times before the time is up. Allows the use of said attack in-fight for the rest of the campaign.
@@ -80,6 +80,7 @@ The following moves can be performed by all characters.
 **Super**-Moves can only be performed in Single-Player mode after learning them in the Bonus-Game.
 
 **Desperation**-Moves can only be performed  when the lifebar is flashing (<20% health points).
+Note: **Desperation**-Moves we're added to all characters from the versus mode, but the release version for NEO·GEO (which is the one we will go for) only has them for the two main characters.
 
 ### Jack Turner
 ![Jack Turner](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Portraits/Jack.png)
