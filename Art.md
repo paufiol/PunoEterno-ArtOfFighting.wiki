@@ -1,13 +1,16 @@
-1. Mood Analysis
+1. [Mood Analysis](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Art/_edit#mood-analysis)
 
-   1.1 General
+   1.1 [General](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Art/_edit#general)
 
-   1.2 Game Manual
+   1.2 [Game Manual]()
 
 
 # Mood Analysis
 ---
-   The overall feeling of the game is eye-catching, with very exaggerated animations to make up for the lack of smooth transition between them, giving to the game dynamism and a feel of action. The history, as simple as it is, helps justify the acts of our protagonists while creating evil characters for the players to fight. 
+
+## General
+
+The overall feeling of the game is eye-catching, with very exaggerated animations to make up for the lack of smooth transition between them, giving to the game dynamism and a feel of action. The history, as simple as it is, helps justify the acts of our protagonists while creating evil characters for the players to fight. 
 
 <img src="https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Art/art-of-fighting-criticsight-poster-2_q9zn.jpg?raw=true" alt="Concept" width="400" />
 
