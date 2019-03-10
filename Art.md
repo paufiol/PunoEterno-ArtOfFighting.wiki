@@ -19,3 +19,13 @@ The overall feeling of the game is eye-catching, with very exaggerated animation
    The game itself, as it uses 16-bit spriting goes for the traditional drawn sprites (versus downscaled images). In order to be eye-catching, the saturation values for most of the colors are very high, and exploiting the NEO·GEO’s color handling uses a very varied palette. It is also important to mention that a strong style of shading is used, both to help imitate volume and emphasising the character’s muscularity. 
 
 <img src="https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Art/ART1.jpg?raw=true" alt="Concept" width="500" />
+
+
+## Game Manual
+
+![]()
+![]()
+![]()
+![]()
+![]()
+![]()
