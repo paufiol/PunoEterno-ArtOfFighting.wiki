@@ -4,6 +4,8 @@
  
      1.2 [VS. Characters](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design/_edit#vs-characters)
 
+     1.3 [Plot]()
+
 2. [Level Analysis](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design/_edit#level-analysis)
 
 3. [Gameplay](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design/_edit#level-analysis)
@@ -35,6 +37,12 @@ These characters are the enemies of History Mode controlled by the CPU and are o
 | **Locked Characters** |  | **After overcoming the story mode these characters will be unlocked.** |
 | ![](https://vignette.wikia.nocookie.net/snk/images/a/ab/Mrbigaof.gif/revision/latest?cb=20100428031512) | Mr. Big | Mr. Big is the gangster boss of Southtown, who kidnaps Yuri so his father Takuma collaborates with the powerful and feared criminal organization he leads. However, his plans will be truncated with the intervention of Robert and Ryo. |
 | ![](https://vignette.wikia.nocookie.net/snk/images/7/73/Mrkarateaof.gif/revision/latest?cb=20100411123610) | Mr. Karate | When Takuma is forced to work as Geese Howard's bodyguard, he created "Mr. Karate" to protect the honor of his family and the school. Takuma decides to continue using the character of "Mr. Karate" when he has to face Ryo, since he was curious to see the true strength of his son and did not want his family ties to contain Ryo. Impressed by Ryo's progress, he will reveal his true identity after being defeated. |
+
+## Plot
+
+In Art of Fighting, Ryo's sister is kidnapped a
+
+
 
 # Level analysis
 
