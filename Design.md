@@ -107,7 +107,7 @@ The following moves can be performed by all characters.
 **Can Walljump:** Yes
 
 ### Lee Pai Long
-![Lee Pai Long](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Portraits/Lee-Pai-Long.png)
+![Lee Pai Long](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Portraits/Lee%20Pai%20Long.png)
 
 | Name | Input | Spirit | Animation |
 |:---:|:---:|:---:|:---:|
@@ -121,7 +121,7 @@ The following moves can be performed by all characters.
 **Can Walljump:** Yes
 
 ### Mickey Rogers
-INSERTAR FOTO PERSONAJE
+![Mickey Rogers](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Portraits/Mickey.png)
 
 | Name | Input | Spirit | Animation |
 |:---:|:---:|:---:|:---:|
