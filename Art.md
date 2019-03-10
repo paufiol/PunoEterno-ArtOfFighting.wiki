@@ -1,6 +1,9 @@
 1. Mood Analysis
+
    1.1 General
+
    1.2 Game Manual
+
 
 # Mood Analysis
 ---
