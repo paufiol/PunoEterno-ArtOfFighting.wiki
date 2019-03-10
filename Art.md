@@ -1,5 +1,8 @@
+1. Mood Analysis
+   1.1 General
+   1.2 Game Manual
 
-## Mood Analysis
+# Mood Analysis
 ---
    The overall feeling of the game is eye-catching, with very exaggerated animations to make up for the lack of smooth transition between them, giving to the game dynamism and a feel of action. The history, as simple as it is, helps justify the acts of our protagonists while creating evil characters for the players to fight. 
 
