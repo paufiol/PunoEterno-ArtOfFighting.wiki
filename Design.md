@@ -67,7 +67,7 @@ The following moves can be performed by all characters.
 **Desperation**-Moves can only be performed  when the lifebar is flashing (<20% health points).
 
 ### Jack Turner
-INSERTAR FOTO PERSONAJE
+![Jack Turner](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Portraits/Jack.png)
 
 | Name | Input | Spirit | Animation |
 |:---:|:---:|:---:|:---:|
@@ -81,7 +81,7 @@ INSERTAR FOTO PERSONAJE
 **Can Walljump:** No
 
 ### John Crawley
-INSERTAR FOTO PERSONAJE
+![John Crawley](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Portraits/John.png)
 
 | Name | Input | Spirit | Animation |
 |:---:|:---:|:---:|:---:|
@@ -94,7 +94,7 @@ INSERTAR FOTO PERSONAJE
 **Can Walljump:** Yes
 
 ### King
-INSERTAR FOTO PERSONAJE
+![King](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Portraits/King.png)
 
 | Name | Input | Spirit | Animation |
 |:---:|:---:|:---:|:---:|
@@ -107,7 +107,7 @@ INSERTAR FOTO PERSONAJE
 **Can Walljump:** Yes
 
 ### Lee Pai Long
-INSERTAR FOTO PERSONAJE
+![Lee Pai Long](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Portraits/Lee-Pai-Long.png)
 
 | Name | Input | Spirit | Animation |
 |:---:|:---:|:---:|:---:|
@@ -136,7 +136,7 @@ INSERTAR FOTO PERSONAJE
 
 ### Mr.Big
 
-INSERTAR FOTO PERSONAJE
+![Mr.Big](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Portraits/Mr.Big.png)
 
 | Name | Input | Spirit | Animation |
 |:---:|:---:|:---:|:---:|
@@ -182,7 +182,7 @@ INSERTAR FOTO PERSONAJE
 **Can Walljump:** Yes
 
 ### Ryuhaku Todoh
-INSERTAR FOTO PERSONAJE
+![Ryuhaku Todoh](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Portraits/Ryuhaku.png)
 
 | Name | Input | Spirit | Animation |
 |:---:|:---:|:---:|:---:|
@@ -194,7 +194,7 @@ INSERTAR FOTO PERSONAJE
 **Can Walljump:** Yes
 
 ### Mr.Karate
-INSERTAR FOTO PERSONAJE
+![Mr.Karate](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Portraits/Mr.Karate.png)
 
 | Name | Input | Spirit | Animation |
 |:---:|:---:|:---:|:---:|
