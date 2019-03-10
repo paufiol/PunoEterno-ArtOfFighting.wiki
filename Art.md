@@ -21,11 +21,13 @@ The overall feeling of the game is eye-catching, with very exaggerated animation
 <img src="https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Art/ART1.jpg?raw=true" alt="Concept" width="500" />
 
 
+
 ## Game Manual
 
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
+![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Art/Manual/PG1.PNG?raw=true)
+![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Art/Manual/PG2.PNG?raw=true)
+![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Art/Manual/PG3.PNG?raw=true)
+![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Art/Manual/PG4.PNG?raw=true)
+![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Art/Manual/PG5.PNG?raw=true)
+![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Art/Manual/PG6.PNG?raw=true)
+![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Art/Manual/PG7.PNG?raw=true)
