@@ -1,6 +1,22 @@
-[Genre](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/General-Analysis#genre)
-[Similar Games](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/General-Analysis#similar-games)
-[Technical Specifications](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/General-Analysis#technical-specifications)
+1. [Genre](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/General-Analysis#genre)
+
+2. [Similar Games](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/General-Analysis#similar-games)
+
+   2.1 [Fatal Fury](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/General-Analysis#fatal-fury)
+
+   2.1 [Street Fighter](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/General-Analysis#street-fighter)
+
+3. [Market Positioning]()
+
+4. [Technical Specifications](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/General-Analysis#technical-specifications)
+
+   4.1[Processors](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/General-Analysis#processors)
+
+   4.2[Memory](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/General-Analysis#memory)
+
+   4.3[Display](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/General-Analysis#display)
+
+5. [History](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/General-Analysis#history)
 
 ## Genre
 ---
