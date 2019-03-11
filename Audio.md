@@ -1,5 +1,7 @@
 # Music 
+---
 If you prefer to navigate the audio folders manually, you can do so [here](https://github.com/paufiol/PDF-A--TheArtOfFighting/tree/master/Wiki%20Material/Audio)
+
 **Note:** Unless stated otherwise, if no **Before**-song is displayed it means the same as during fighting will play.
 
 | Level | Name | Scene where it plays |
@@ -18,3 +20,14 @@ If you prefer to navigate the audio folders manually, you can do so [here](https
 | 7th fight, against Mr.Big | **Before:** []() <br> **During:** [Blue Moon Factory](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Audio/7th%20Fight/Fighting/Blue%20Moon%20Factory.ogg) <br> **After:** [Fight Uninjured](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Audio/7th%20Fight/After%20Fighting/Fight%20Uninjured.ogg)  | ![]() |
 | 8th fight, against Mr.Karate | **Before:** [Wait a Moment](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Audio/8th%20Fight/Riding%20to%20the%20Fight/Wait%20a%20Moment.ogg) <br> **During:** [The Tengu Show](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Audio/8th%20Fight/Fighting/The%20Tengu%20Show.ogg) <br> **After:** if lost: [I Can't Do It](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Audio/8th%20Fight/Losing%20Theme/I%20Can%20t%20Do%20It.ogg)   <br> if won: [Hey, Let's Do It Again!](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Audio/8th%20Fight/Continue%20Song/Hey%20Let%20s%20Do%20It%20Again.ogg) | ![]() |
 | Final | [Is That Our Kid?](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Audio/Final%20Song/Is%20That%20Our%20Kid.ogg) | ![]() |
+
+# Sound Effects
+---
+
+All files can be accesed [here]()
+
+*[UI related effects]()
+*[Combat effects]()
+*[Bonus game effects]()
+*[Transition zones effects]()
+*[Unknown sound effects]()
