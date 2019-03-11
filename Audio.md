@@ -7,7 +7,6 @@ If you prefer to navigate the audio folders manually, you can do so [here](https
 | Start Screen | [Theme of the Dragon and Tiger]() | ![]() |
 | Tutorial & Character selection | [Which One Do You Want I Want This One Player]() | ![]() |
 | Vehicle transitions & map | [Wait Yuri]() | ![]() |
-
 | 1st fight, against Ryuhaku Todoh | **Before:** [Welcome to the Todoh Mansion]() <br> **During:** [Ryuhaku Todoh’s Theme]() <br> **After:** [Aah I want to return to Japan]()  | ![]() |
 | 2nd fight, against Jack Turner| **Before:** []() <br> **During:** [Mame mame mame]() <br> **After:** [Delinquents Do Have Honor Too]()  | ![]() |
 | Bonus game| **Before:** [Bonus Game Theme]() <br> **During:** [No Music is played during the bonus game.]() <br> **After:** [Strike Strike]()  | ![]() |
