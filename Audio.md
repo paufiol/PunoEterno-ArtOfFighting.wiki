@@ -15,5 +15,5 @@ If you prefer to navigate the audio folders manually, you can do so [here](https
 | 5th fight, against Mickey Rogers | **Before:** [Welcome to Downtown]() <br> **During:** [Gosuue Kanji]() <br> **After:** [Being Tough Was Good]()  | ![]() |
 | 6th fight, against John Crawley| **Before:** []() <br> **During:** [Kouko Bokan!]() <br> **After:** [Flying Booom!!]()  | ![]() |
 | 7th fight, against Mr.Big | **Before:** []() <br> **During:** [Blue Moon Factory]() <br> **After:** [Fight Uninjured]()  | ![]() |
-| 8th fight, against Mr.Karate | **Before:** [Wait a Moment]() <br> **During:** [The Tengu Show]() <br> **After:** if lost:[I Can't Do It]()   <br> if won: [Hey, Let's Do It Again!]() | ![]() |
+| 8th fight, against Mr.Karate | **Before:** [Wait a Moment]() <br> **During:** [The Tengu Show]() <br> **After:** if lost: [I Can't Do It]()   <br> if won: [Hey, Let's Do It Again!]() | ![]() |
 | Final | Is That Our Kid? | ![]() |
