@@ -26,8 +26,8 @@ If you prefer to navigate the audio folders manually, you can do so [here](https
 
 All files can be accesed [here]()
 
-*[UI related effects]()
-*[Combat effects]()
-*[Bonus game effects]()
-*[Transition zones effects]()
-*[Unknown sound effects]()
+* [UI related effects]()
+* [Combat effects]()
+* [Bonus game effects]()
+* [Transition zones effects]()
+* [Unknown sound effects]()
