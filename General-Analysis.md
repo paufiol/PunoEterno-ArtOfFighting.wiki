@@ -1,4 +1,6 @@
 [Genre](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/General-Analysis#genre)
+[Similar Games](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/General-Analysis#similar-games)
+[Technical Specifications](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/General-Analysis#technical-specifications)
 
 ## Genre
 ---
@@ -44,7 +46,7 @@ Each player had his back history and nationality and along with his detailed gra
 <img src="https://cdn.hobbyconsolas.com/sites/navi.axelspringer.es/public/media/image/2016/02/564516-street-fighter-ii-analisis-retro.jpg" alt="Street Fighter 2" width="500"/>
 
 *Street Fighter 2 Screenshot.*
-## Tecnical specifications
+## Technical specifications
 ---
 
 The game was originally released for the NEO·GEO, a fourth generation console released in 1990. Initially it was an arcade system (called Multi Video System, aka MVS) that later on was made a home console (AES or Advanced Entertainment System). The two devices were essentially the same, with minor differences in videogames for both parts being present in the same ROM.
