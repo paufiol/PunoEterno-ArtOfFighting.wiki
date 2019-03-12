@@ -45,7 +45,21 @@ In Art of Fighting, Ryo's sister is kidnapped a
 
 
 # Level analysis
+**As Ryo Sakazaki**
 
+| Scene | Image | Location | Opponent | Information | Difficulty |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| Scene 1 |![]()| Karuta | Todo | ... | ? |
+| Scene 2 |![]()| Mac's Bar | Jack | ... | ? |
+| Bonus Game |![]()| Bonus Area | - | ... | ? |
+| Scene 3 |![]()| Chinatown | Lee | ... | ? |
+| Scene 4 |![]()| "L'Amor" Restaurant | King | ... | ? |
+| Bonus Game |![]()| Bonus Area | - | ... | ? |
+| Scene 5 |![]()| Downtown | Micky | ... | ? |
+| Scene 6 |![]()| The Guardian | John | ... | ? |
+| Bonus Game |![]()| Bonus Area | - | ... | ? |
+| Scene 7 |![]()| The Factory | Mr. Big | ... | ? |
+| Scene 8 |![]()| Karate Gym | Unknown | ... | ? |
 <body></body>
 
 # Gameplay 
