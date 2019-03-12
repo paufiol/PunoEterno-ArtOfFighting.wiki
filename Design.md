@@ -62,7 +62,7 @@ These characters are the enemies of History Mode controlled by the CPU and are o
 | Scene 6 |![]()| The Guardian | John | ... | ? |
 | Bonus Game |![]()| Bonus Area | - | ... | ? |
 | Scene 7 |![]()| The Factory | Mr. Big | ... | ? |
-| Scene 8 |![]()| Karate Gym | Unknown | ... | ? |
+| Scene 8 |![]()| Karate Gym | Mr. Karate | ... | ? |
 <body></body>
 
 # Gameplay 
