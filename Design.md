@@ -40,7 +40,10 @@ These characters are the enemies of History Mode controlled by the CPU and are o
 
 ## Plot
 
-In Art of Fighting, Ryo's sister is kidnapped a
+In Art of Fighting, Ryo's sister (Yuri Sakazaki) is kidnapped and the main purpose of Ryo with his best friend Robert Gracia is discover who is the kidnapper. To archieve it they will have to fight different villians that have information about the whereabouts of Yuri and rescue her.
+
+### Lines of game dialogue:
+
 
 
 
