@@ -191,7 +191,7 @@ Note: **Desperation**-Moves we're added to all characters from the versus mode, 
 **Note:** Mr.Big cannot jump.
 
 ### Robert Garcia
-INSERTAR FOTO PERSONAJE
+![Robert Garcia](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Portraits/robert.png)
 
 | Name | Input | Spirit | Animation |
 |:---:|:---:|:---:|:---:|
@@ -207,7 +207,7 @@ INSERTAR FOTO PERSONAJE
 **Can Walljump:** Yes
 
 ### Ryo Sakazaki
-INSERTAR FOTO PERSONAJE
+![Ryo Sazaki](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Portraits/Ryo.png)
 
 | Name | Input | Spirit | Animation |
 |:---:|:---:|:---:|:---:|
