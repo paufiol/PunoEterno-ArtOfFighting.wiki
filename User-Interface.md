@@ -42,9 +42,9 @@ Every time you defeat your rival appears your score earned and a text telling th
 
 ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/aof011.png)
 
-If your lifebar goes to 0, appears a text that tells that "YOU LOSE".
+If your lifebar goes to 0, appears a text that tells that "YOU LOST".
 
-![]();
+![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/aof016.png)
 
 After being defeated two times, the enemy of the stage will encorage you with a first plane.
 
@@ -66,9 +66,10 @@ Then you go to the map and the main character move to the marked place of the ma
 
 ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/aof014.png)
 
-Every 3 enemies defeated you will go to bonus area to play a minigame that gives you a power up.
+Every 2 enemies defeated you will go to bonus area and you have to choose to a minigame to play and it will give you a power.
 
-![]()
+![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/mini1.png)
+![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/mini2.png)
 
 Finally, after defeating all enemies you have to introduce three characters to be registred at the Score List. After that the credits will appear and return you to the "First Screen".
 
