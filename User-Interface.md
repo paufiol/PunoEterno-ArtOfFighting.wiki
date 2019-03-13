@@ -76,4 +76,9 @@ Finally, after defeating all enemies you have to introduce three characters to b
 ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/aof000k.png)
 
 
+## HUD Analysis
+
+
+
+
 
