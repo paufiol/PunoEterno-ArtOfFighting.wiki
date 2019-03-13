@@ -42,5 +42,37 @@ Every time you defeat your rival appears your score earned and a text telling th
 
 ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/aof011.png)
 
+If your lifebar goes to 0, appears a text that tells that "YOU LOSE".
+
+![]();
+
+After being defeated two times, the enemy of the stage will encorage you with a first plane.
+
+![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/aof008.png)
+
+Then you will have 10 seconds to fight again if you have credits or if you haven't, you can press 10 times a button to skip this screen.
+
+![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/aof009.png)
+
+Finally, if you gave up appears the Game Over screen and returns you to the "Insert Coin screen".
+
+![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/aof010.png)
+
+If you have defeated two times the enemy, you will go to a scene where he is damaged and advance the game's plot.
+
+![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/aof012.png)
+
+Then you go to the map and the main character move to the marked place of the map.
+
+![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/aof014.png)
+
+Every 3 enemies defeated you will go to bonus area to play a minigame that gives you a power up.
+
+![]()
+
+Finally, after defeating all enemies you have to introduce three characters to be registred at the Score List. After that the credits will appear and return you to the "First Screen".
+
+![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/aof000k.png)
+
 
 
