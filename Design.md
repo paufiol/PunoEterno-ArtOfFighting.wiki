@@ -57,10 +57,10 @@ One of the most important points is getting used and mastering the controls, com
 
 **As Ryo Sakazaki**
 
-| Scene | Location | Opponent | Information |Image |
+| Scene | Location | Opponent |  Information | Image |
 | :---: | :---: | :---: | :---: | :---: |
-| Scene 1 | Karuta | Todo | ... |![Stage 1](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Stages/Stage_1.png?raw=true)|
-| Scene 2 | Mac's Bar | Jack | ... |![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Stages/Stage_2.png?raw=true)|
+| Scene 1 | Karuta | Ryuhaku Todo | Todo will be our introduction into the game, an easy enemy to obligate us to learn about our character and his moves.|![Stage 1](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Stages/Stage_1.png?raw=true)|
+| Scene 2 | Mac's Bar | Jack | With Jack we experience the first huge difficulty jump, we have to face an opponent with extra health, although he is pretty slow he has strong attacks. |![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Stages/Stage_2.png?raw=true)|
 | Bonus Game | Bonus Area | - | ... |![]()|
 | Scene 3 | Chinatown | Lee | ... |![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Stages/Stage_3.png?raw=true)|
 | Scene 4 | "L'Amor" Restaurant | King | ... |![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Stages/Stage_4.png?raw=true)|
