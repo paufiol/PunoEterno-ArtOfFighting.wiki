@@ -1,12 +1,16 @@
 # Page Content
 
-1. Game Workflow
-  1.1 Start and Main Menu
-  1.2 In Game (1P)
-  1.3 In Game (2P)
+[1. Game Workflow](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/User-Interface/#game-workflow)
+
+   [1.1 Start and Main Menu](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/User-Interface/#Start-and-Main-Menu)
+
+   1.2 In Game (1P)
+
+   1.3 In Game (2P)
   
-2. HUD Analysis
-3. UI Navigation Map
+[2. HUD Analysis](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/User-Interface/#hud-analysis)
+
+[3. UI Navigation Map](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/User-Interface/#ui-navigation-map)
 
 
 ## Game Workflow
