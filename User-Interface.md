@@ -1,9 +1,15 @@
 # Page Content
 
+1. Game Workflow
+  1.1 Start and Main Menu
+  1.2 In Game (1P)
+  1.3 In Game (2P)
+  
+2. HUD Analysis
+3. UI Navigation Map
+
 
 ## Game Workflow
-
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/Esquema.png) 
 
 ### Start and Main Menu
 
@@ -79,6 +85,10 @@ Finally, after defeating all enemies you have to introduce three characters to b
 
 
 ## HUD Analysis
+
+## UI Navigation Map
+
+![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/Esquema.png) 
 
 
 
