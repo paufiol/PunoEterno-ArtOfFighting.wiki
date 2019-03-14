@@ -1,4 +1,4 @@
-1. [Mood Analysis](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Art/_edit#mood-analysis)
+1. [Mood Analysis](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Art#mood-analysis)
 
    1.1 [General](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Art/_edit#general)
 
