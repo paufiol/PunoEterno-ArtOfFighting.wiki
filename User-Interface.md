@@ -3,6 +3,8 @@
 
 ## Game Workflow
 
+![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/Esquema.png) 
+
 ### Start and Main Menu
 
 The first screen you can see is the NEO-GEO logo and the model of the machine in which is playing. 
