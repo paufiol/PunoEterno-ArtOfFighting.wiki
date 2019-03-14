@@ -24,11 +24,12 @@ If you prefer to navigate the audio folders manually, you can do so [here.](http
 # Sound Effects
 ---
 
-All files can be accesed [here]()
+All files can be accesed [here.](https://github.com/paufiol/PDF-A--TheArtOfFighting/tree/master/Wiki%20Material/Audio/FX)
 
-* [UI related effects]()
-* [Combat effects]()
-* [Scenes](https://github.com/paufiol/PDF-A--TheArtOfFighting/tree/master/Wiki%20Material/Audio/FX/Scenes)
-* [Bonus game effects]()
-* [Transition zones effects]()
-* [Unknown sound effects]()
+
+* [Combat effects](https://github.com/paufiol/PDF-A--TheArtOfFighting/tree/master/Wiki%20Material/Audio/FX/Combat)
+* [Scenes narrator](https://github.com/paufiol/PDF-A--TheArtOfFighting/tree/master/Wiki%20Material/Audio/FX/Scenes)
+* [Bonus game effects](https://github.com/paufiol/PDF-A--TheArtOfFighting/tree/master/Wiki%20Material/Audio/FX/Bonus%20game)
+* [Character voice lines](https://github.com/paufiol/PDF-A--TheArtOfFighting/tree/master/Wiki%20Material/Audio/FX/Characters)
+* [Myscellaneous](https://github.com/paufiol/PDF-A--TheArtOfFighting/tree/master/Wiki%20Material/Audio/FX/Game)
+* [Score effects](https://github.com/paufiol/PDF-A--TheArtOfFighting/tree/master/Wiki%20Material/Audio/FX/HighScore)
