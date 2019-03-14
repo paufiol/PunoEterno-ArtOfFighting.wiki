@@ -48,21 +48,28 @@ These characters are the enemies of History Mode controlled by the CPU and are o
 
 
 # Level analysis
+## Difficulty
+
+Art of Fighting is a game with a progressive difficulty, meaning that as you keep going through the stages it grows within, but also unfair at some points with unbalanced fights.
+One of the most important points is mastering and getting used to controls combos and timing of our character, also of our opponent and despite achieving that once you defeat Todo the difficulty keeps increasing up to unreasonable and frustrating levels.
+
+## Each level
+
 **As Ryo Sakazaki**
 
-| Scene | Image | Location | Opponent | Information | Difficulty |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| Scene 1 |![]()| Karuta | Todo | ... | ? |
-| Scene 2 |![]()| Mac's Bar | Jack | ... | ? |
-| Bonus Game |![]()| Bonus Area | - | ... | ? |
-| Scene 3 |![]()| Chinatown | Lee | ... | ? |
-| Scene 4 |![]()| "L'Amor" Restaurant | King | ... | ? |
-| Bonus Game |![]()| Bonus Area | - | ... | ? |
-| Scene 5 |![]()| Downtown | Micky | ... | ? |
-| Scene 6 |![]()| The Guardian | John | ... | ? |
-| Bonus Game |![]()| Bonus Area | - | ... | ? |
-| Scene 7 |![]()| The Factory | Mr. Big | ... | ? |
-| Scene 8 |![]()| Karate Gym | Mr. Karate | ... | ? |
+| Scene | Location | Opponent | Information |Image |
+| :---: | :---: | :---: | :---: | :---: |
+| Scene 1 | Karuta | Todo | ... |![]()|
+| Scene 2 | Mac's Bar | Jack | ... |![]()|
+| Bonus Game | Bonus Area | - | ... |![]()|
+| Scene 3 | Chinatown | Lee | ... |![]()|
+| Scene 4 | "L'Amor" Restaurant | King | ... |![]()|
+| Bonus Game | Bonus Area | - | ... |![]()|
+| Scene 5 | Downtown | Micky | ... |![]()|
+| Scene 6 | The Guardian | John | ... |![]()|
+| Bonus Game | Bonus Area | - | ... |![]()|
+| Scene 7 | The Factory | Mr. Big | ... |![]()|
+| Scene 8 | Karate Gym | Mr. Karate | ... |![]()|
 <body></body>
 
 # Gameplay 
