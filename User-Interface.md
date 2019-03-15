@@ -2,11 +2,11 @@
 
 * [Game Workflow](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/User-Interface/#game-workflow)
 
-* * [Start and Main Menu](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/User-Interface/#start-and-main-menu)
+  * [Start and Main Menu](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/User-Interface/#start-and-main-menu)
 
-* * In Game (1P)
+  * In Game (1P)
 
-* * In Game (2P)
+  * In Game (2P)
   
 * [HUD Analysis](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/User-Interface/#hud-analysis)
 
