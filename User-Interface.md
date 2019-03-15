@@ -103,7 +103,7 @@ Power bar: It is below. When the fighter uses a super attack or combo, the bar i
 
 6. Credit: Count the credit of player 1 and player 2 sides.
 
-7: 2P: Indicates that a second player can join the fight.
+7. 2P: Indicates that a second player can join the fight.
 
 ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/hudjeje%20anal.png?raw=true)
 
