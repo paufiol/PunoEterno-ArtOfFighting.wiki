@@ -90,6 +90,8 @@ Finally, after defeating all enemies you have to introduce three characters to b
 
 ## HUD Analysis
 
+
+
 **1. Picture and Name of the Fighter**
 
 **2. Life bar:** It is upside. When the fighter is damaged, the bar turns red. When is totally red, the fighter is defeated.
@@ -104,10 +106,13 @@ Power bar: It is below. When the fighter uses a super attack or combo, the bar i
 **6. Credit:** Count the credit of player 1 and player 2 sides.
 
 **7. 2P:** Indicates that a second player can join the fight.
+
 **8. Rounds Won:** Indicates how many rounds have you won. Who wins 2 rounds, win the fight.
+
 **9. Fights Won:** In Player vs Player mode, both players have a counter that counts how many fights have they won.
 
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/hudjeje%20anal.png?raw=true) ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/aof025.png)
+![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/hudanalysis.png) 
+![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/aof025.png)
 
 ## UI Navigation Map
 
