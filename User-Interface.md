@@ -30,7 +30,7 @@ Once we've inserted a coin we move to the main menu, where we have 30 seconds to
 ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/aof003.png) 
 
 
-## In Game
+## In Game (1P)
 
 If we press 1P Button, we will start a short tutorial about how to play. We can skip it pressing any button.
 
