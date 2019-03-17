@@ -52,11 +52,11 @@ Then, we start we start fighting with him.
 
 Every time you defeat your rival in a round a text telling that "YOU WON" and your earned score appear.
 
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/aof011.png)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/UI/Menu%20Workflow/Workflow11.png?raw=true)
 
 If you lose, then it appears a text that tells that "YOU LOST".
 
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/aof016.png)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/UI/Menu%20Workflow/Workflow15.png?raw=true)
 
 After being defeated two times, the enemy of the stage will taunt you while we see him in a first plane.
 
@@ -85,7 +85,7 @@ Every 2 enemies defeated you will go to bonus area where you have to choose a mi
 
 Finally, after defeating all enemies you have to introduce three characters to be registred at the Score List. After that the credits will appear and you will be returned to the "First Screen".
 
-![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/UI/Menu%20Workflow/Workflow0.png)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/raw/master/Wiki%20Material/UI/Menu%20Workflow/Workflow3.png)
 
 ### In Game (2P) 
 
