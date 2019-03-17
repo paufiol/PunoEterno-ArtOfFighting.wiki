@@ -122,8 +122,8 @@ After one of the players wins a fight, it will appears a screen with the player 
 
 **9. Fights Won:** In Player vs Player mode, both players have a counter that counts how many fights have they won.
 
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/hudanalysis.png) 
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/aof025.png)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/UI/Menu%20Workflow/hudanalysis.png) 
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/UI/Menu%20Workflow/Workflow16.png)
 
 If you wish to see the complete spritesheet of all the User Interface, click [here.]()
 
