@@ -78,6 +78,22 @@ Click on each scene image to see it in full resolution.
 + **Green squares:** Hurtboxes surround the character defining the area in which he can be hitted, a hitbox most connect with it in order to deal damage to the character.
 + **Yellow squares:** Follows the character sprite, establishing his current position.
 
+   + Ryo Sakazaki
+
+![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/Ryo%20HurtBox.png?raw=true) ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/Ryo%20HitBox.png?raw=true) 
+
+   + Robert García
+
+![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/Robert%20HurtBox.png?raw=true) ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/Robert%20Hitbox.png?raw=true) 
+   + Ryuhaku Todo
+   + Jack Turner
+   + Lee Pai Long
+   + King
+   + Mickey Rogers
+   + John Crawley
+   + Mr. Big
+   + Mr. Karate
+
 # Gameplay 
 ---
 The player’s objective is to either knock out the opponent or have more health points when the round’s timer goes off. Each match consists on best of three rounds, lasting . To do so, the player must attack its foe by using the controls listed below while moving in a 2D space (right, left, up, down, and all their diagonals, for a total of 8 directions). The game can be played using only simple moves, but by doing so the player handicaps itself and makes the experience significantly more boring. That is because combos, albeit complex, feel more rewarding. To use these attacks, the user has to spend ki (energy) from its bar.
