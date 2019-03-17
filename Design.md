@@ -8,6 +8,13 @@
 
 * [Level Analysis](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design/#level-analysis)
 
+     * [Difficulty](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design#difficulty)
+
+     * [Each Level](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design#each-level
+
+     * [Collision Layout](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design#difficulty))
+
+
 * [Gameplay](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design/#level-analysis)
 
 # Narrative structure
