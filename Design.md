@@ -172,12 +172,12 @@ Note: **Desperation**-Moves we're added to all characters from the versus mode, 
 ### Jack Turner
 ![Jack Turner](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Portraits/Jack.png)
 
-| Name | Input | Spirit | Animation |
-|:---:|:---:|:---:|:---:|
-| Super Drop Kick | ![CDb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/CDb.png)+ ![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 20% | |
-| Slide Kick | ![Qcf](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcf.png) + ![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 20% | |
-| Knuckle Pad | ![Qcf](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcf.png) + ![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png)  | 20% | |
-| Sliding Knee | ![Qcf](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcf.png) + ![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png)  | 0% | |
+| Name | Input | Spirit |
+|:---:|:---:|:---:|
+| Super Drop Kick | ![CDb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/CDb.png)+ ![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 20% | 
+| Slide Kick | ![Qcf](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcf.png) + ![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 20% | 
+| Knuckle Pad | ![Qcf](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcf.png) + ![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png)  | 20% | 
+| Sliding Knee | ![Qcf](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcf.png) + ![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png)  | 0% | 
 
 **Can Throw:** Yes (Bodyslam)
 
@@ -186,11 +186,11 @@ Note: **Desperation**-Moves we're added to all characters from the versus mode, 
 ### John Crawley
 ![John Crawley](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Portraits/John.png)
 
-| Name | Input | Spirit | Animation |
-|:---:|:---:|:---:|:---:|
-| Mega Smash |  ![Qcf](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcf.png) + ![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 20% | |
-| Overdrive Kick |  ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png) + ![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 20%| |
-| Flying Attack | ![CDb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/CDb.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 20% | |
+| Name | Input | Spirit |
+|:---:|:---:|:---:|
+| Mega Smash |  ![Qcf](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcf.png) + ![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 20% | 
+| Overdrive Kick |  ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png) + ![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 20%| 
+| Flying Attack | ![CDb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/CDb.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 20% | 
 
 **Can Throw:** No
 
@@ -199,11 +199,11 @@ Note: **Desperation**-Moves we're added to all characters from the versus mode, 
 ### King
 ![King](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Portraits/King.png)
 
-| Name | Input | Spirit | Animation |
-|:---:|:---:|:---:|:---:|
-| Venom Strike | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png) + ![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 20% | |
-| Gale Kick | ![Qcf](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcf.png) + ![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 20% | |
-| 2-Layer Flying Kick| ![CDb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/CDb.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 25% | |
+| Name | Input | Spirit |
+|:---:|:---:|:---:|
+| Venom Strike | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png) + ![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 20% | 
+| Gale Kick | ![Qcf](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcf.png) + ![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 20% |
+| 2-Layer Flying Kick| ![CDb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/CDb.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 25% |
 
 **Can Throw:** No
 
@@ -271,8 +271,8 @@ Note: **Desperation**-Moves we're added to all characters from the versus mode, 
 ### Ryo Sakazaki
 ![Ryo Sazaki](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Portraits/Ryo.png)
 
-| Name | Input | Spirit | Animation |
-|:---:|:---:|:---:|:---:|
+| Name | Input | Spirit |
+|:---:|:---:|:---:|
 | Ko'ou Ken | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 20% | 
 | Kohou |![Dp](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Dp.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 0% | 
 | Hien Shippuu Kyaku | ![CDb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/CDb.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 25% | 
