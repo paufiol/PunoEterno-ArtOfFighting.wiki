@@ -37,7 +37,7 @@ The overall feeling of the game is eye-catching, with very exaggerated animation
 
 # Sprites 
 ---
-The entire folder with all the spritesheets can be found [here.]()
+The entire folder with all the spritesheets can be found [here.](https://github.com/paufiol/PunoEterno-ArtOfFighting/tree/master/Wiki%20Material/Art/Sprites/Characters)
  
 
 [*Jack Turner*](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Characters/Jack_Spritesheet.png) ![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Characters/Jack_Spritesheet.png)
@@ -50,7 +50,7 @@ The entire folder with all the spritesheets can be found [here.]()
 
 [*Mickey Rogers*](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Characters/Micky_Spritesheet.png) ![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Characters/Micky_Spritesheet.png)
 
-[*Mr.Big*](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Characters/mrbig_Spritesheet.png) ![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Characters/mrbig_Spritesheet.png)
+[*Mr.Big*](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Characters/mrbig_sprites.png) ![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Characters/mrbig_sprites.png)
 
 [*Robert Garcia*](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Characters/Robert_Spritesheet.png) ![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Characters/Robert_Spritesheet.png)
 
@@ -62,13 +62,21 @@ The entire folder with all the spritesheets can be found [here.]()
 
 # Level Art
 ---
-The entire folder with all the tilesets (plus some additional sprites that are background related) can be found [here.]()
+The entire folder with all the tilesets (plus some additional sprites that are background related) can be found [here.](https://github.com/paufiol/PunoEterno-ArtOfFighting/tree/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets)
 
-* [Karuta]() ![]()
-* [Mac's Bar]() ![]()
-* [Chinatown]() ![]()
-* [*L'Amor* Restaurant]() ![]()
-* [Downtown]() ![]()
-* [The Guardian]() ![]()
-* [The Factory]() ![]()
-* [Karate gym]() ![]()
+
+[Karuta](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/karuta.png) ![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/karuta.png)
+
+[Mac's Bar](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/jack_stage.png) ![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/jack_stage.png)
+
+[Chinatown](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/chinatown.png) ![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/chinatown.png)
+
+[*L'Amor* Restaurant](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/l_amor.png) ![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/l_amor.png)
+
+[Downtown](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/downtown.png) ![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/downtown.png)
+
+[The Guardian](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/GUARDIAN.png) ![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/GUARDIAN.png)
+
+[The Factory](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/factory.png) ![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/factory.png)
+
+[Karate gym](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/Karate%20Gym.png) ![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/Karate%20Gym.png)
