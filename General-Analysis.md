@@ -63,6 +63,14 @@ Each player had his back history and nationality and along with his detailed gra
 <img src="https://cdn.hobbyconsolas.com/sites/navi.axelspringer.es/public/media/image/2016/02/564516-street-fighter-ii-analisis-retro.jpg" alt="Street Fighter 2" width="500"/>
 
 *Street Fighter 2 Screenshot.*
+
+## Market Positioning
+---
+Art of Fighting was a game released by SNK with the goal of taking a part of the recreative market sales, since fighting games were the trend at the time. Initially it was released for arcades, where its main benefit was that the NEO·GEO MVS was able to hold various games, making it more space efficient for arcade owners.
+<br>With the appearance of the home version, the game moved its aim towards a more niche market composed mostly of Hardcore users, because of the extremely elevated prices of both the NEO·GEO and the games themselves. Even though it never surpassed the popularity of other brands such as Street Fighter, Fatal fury, it managed to hold a solid share of the market for a long time and created the base for future installments.
+
+
+
 ## Technical specifications
 ---
 
