@@ -127,7 +127,7 @@ After one of the players wins a fight, it will appears a screen with the player 
 
 **Complete User Interface Spritesheet:**
 
-[](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/UI/UI_AOF.png?raw=true)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/UI/UI_AOF.png?raw=true)
 
 ## UI Navigation Map
 
