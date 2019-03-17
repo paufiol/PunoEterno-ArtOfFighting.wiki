@@ -31,7 +31,7 @@ In-game | Menu
 - Github: [FranGV98](https://github.com/FranGV98)
 
 **Pau Fiol** 
-- Responsability: **Design**
+- Responsability: **Management**
 - Github: [Paufiol](https://github.com/paufiol)
 
 **Daniel Ruiz**
@@ -39,7 +39,7 @@ In-game | Menu
 - Github: [xsiro](https://github.com/xsiro)
 
 **Aitor Luque**
-- Responsability: **Management**
+- Responsability: **Design**
 - Github: [Aitorlb7](https://github.com/Aitorlb7)
 ---
 
