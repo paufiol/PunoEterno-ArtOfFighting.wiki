@@ -125,6 +125,8 @@ After one of the players wins a fight, it will appears a screen with the player 
 ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/hudanalysis.png) 
 ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/aof025.png)
 
+If you wish to see the complete spritesheet of all the User Interface, click [here.]()
+
 ## UI Navigation Map
 
 [![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/Esquema.png)](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Menu%20Workflow/Esquema.png) 
