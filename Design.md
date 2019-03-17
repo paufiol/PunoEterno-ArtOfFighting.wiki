@@ -15,7 +15,7 @@
      * [Collision Layout](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design#collision-layout)
 
 
-* [Gameplay](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design/#level-analysis)
+* [Gameplay](https://github.com/paufiol/PunoEterno-ArtOfFighting/wiki/Design#gameplay)
 
 # Narrative structure
 
