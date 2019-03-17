@@ -44,11 +44,11 @@ Regardless of the character choice, the story and the UI flow will be the same. 
 
 First, we have a short dialogue with the enemy.
 
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/aof006.png)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/UI/Menu%20Workflow/Workflow6.png)
 
 Then, we start we start fighting with him. 
 
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/aof007.png)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/UI/Menu%20Workflow/Workflow7.png)
 
 Every time you defeat your rival in a round a text telling that "YOU WON" and your earned score appear.
 
@@ -60,43 +60,43 @@ If you lose, then it appears a text that tells that "YOU LOST".
 
 After being defeated two times, the enemy of the stage will taunt you while we see him in a first plane.
 
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/aof008.png)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/UI/Menu%20Workflow/Workflow8.png)
 
 Then you will have 10 seconds to fight again if you have credits or, if you haven't, a countdown will appear. You take of one second from the countdown every time you press any button.
 
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/aof009.png)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/UI/Menu%20Workflow/Workflow9.png)
 
 Finally, if you gave up appears the Game Over screen and returns you to the "Insert Coin screen".
 
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/aof010.png)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/UI/Menu%20Workflow/Workflow10.png)
 
 If you have defeated the enemy, you will go to a scene where he is wounded, again in a first plane, and advance the game's plot.
 
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/aof012.png)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/UI/Menu%20Workflow/Workflow12.png)
 
 Afterwards you go to the map and the main character travels to the marked place of the map.
 
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/aof014.png)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/UI/Menu%20Workflow/Workflow14.png)
 
 Every 2 enemies defeated you will go to bonus area where you have to choose a minigame to play in order to gain a benefit.
 
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/mini1.png)
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/mini2.png)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/UI/Menu%20Workflow/Minigame1.png)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/UI/Menu%20Workflow/Minigame2.png)
 
 Finally, after defeating all enemies you have to introduce three characters to be registred at the Score List. After that the credits will appear and you will be returned to the "First Screen".
 
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/aof000k.png)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/UI/Menu%20Workflow/Workflow0.png)
 
 ### In Game (2P) 
 
 If we press "2P Button" on the main menu screen or during the single player mode, when you are fighting. You will go to a Character selector where both players have 10 seconds to choose a character before the fight starts. 
 
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/2PChars.png)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/UI/Menu%20Workflow/2PChars.png)
 
 After one of the players wins a fight, it will appears a screen with the player who won and a timer from 9 to 0 waiting for another fight. If no one joined, you will be redirected to Single player mode. If someone joins the fight you will redirected to choose a character to fight.
 
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/2PWIN.png)
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/2PCOUNT.png)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/UI/Menu%20Workflow/2PWIN.png)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/UI/Menu%20Workflow/2PCOUNT.png)
 
 
 ## HUD Analysis
@@ -129,7 +129,7 @@ If you wish to see the complete spritesheet of all the User Interface, click [he
 
 ## UI Navigation Map
 
-[![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/Esquema.png)](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Menu%20Workflow/Esquema.png) 
+[![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/UI/Menu%20Workflow/Esquema.png?raw=true)](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/UI/Menu%20Workflow/Esquema.png?raw=true) 
 
 
 
