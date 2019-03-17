@@ -1,6 +1,6 @@
 * [Music](https://github.com/paufiol/PunoEterno-ArtOfFighting/wiki/Audio#music)
 
-* [Sound Effects] ()
+* [Sound Effects](https://github.com/paufiol/PunoEterno-ArtOfFighting/wiki/Audio#sound-effects)
 
 # Music 
 ---
