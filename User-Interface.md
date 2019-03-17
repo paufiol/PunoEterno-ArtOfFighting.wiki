@@ -1,4 +1,3 @@
-# Page Content
 
 * [Game Workflow](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/User-Interface/#game-workflow)
 
