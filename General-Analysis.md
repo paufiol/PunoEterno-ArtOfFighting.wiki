@@ -6,7 +6,7 @@
 
    * [Street Fighter](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/General-Analysis#street-fighter)
 
-* [Market Positioning]()
+* [Market Positioning](https://github.com/paufiol/PunoEterno-ArtOfFighting/wiki/General-Analysis#market-positioning)
 
 * [Technical Specifications](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/General-Analysis#technical-specifications)
 
