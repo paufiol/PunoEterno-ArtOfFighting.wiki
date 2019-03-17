@@ -85,34 +85,34 @@ The entire folder with all the spritesheets can be found [here.](https://github.
 The entire folder with all the tilesets (plus some additional sprites that are background related) can be found [here.](https://github.com/paufiol/PunoEterno-ArtOfFighting/tree/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets)
 
 
-[Karuta](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/karuta.png)
+[Karuta](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/Karuta_Spritesheet.png?raw=true)
 
 ![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/Karuta_Spritesheet.png?raw=true)
 
-[Mac's Bar](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/jack_stage.png) 
+[Mac's Bar](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/Bar_Spritesheet.png?raw=true) 
 
 ![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/Bar_Spritesheet.png?raw=true)
 
-[Chinatown](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/chinatown.png) 
+[Chinatown](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/Chinatown_Spritesheet.png?raw=true) 
 
 ![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/Chinatown_Spritesheet.png?raw=true)
 
-[*L'Amor* Restaurant](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/l_amor.png) 
+[*L'Amor* Restaurant](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/Restaurant_Spritesheet.png?raw=true) 
 
 ![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/Restaurant_Spritesheet.png?raw=true)
 
-[Downtown](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/downtown.png) 
+[Downtown](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/Downtown_Spritesheet.png?raw=true) 
 
 ![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/Downtown_Spritesheet.png?raw=true)
 
-[The Guardian](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/GUARDIAN.png) 
+[The Guardian](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/Carrier_Spritesheet.png?raw=true) 
 
 ![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/Carrier_Spritesheet.png?raw=true)
 
-[The Factory](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/factory.png) 
+[The Factory](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/Factory_Spritesheet.png?raw=true) 
 
 ![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/Factory_Spritesheet.png?raw=true)
 
-[Karate gym](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/Karate%20Gym.png) 
+[Karate gym](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/Gym_Spritesheet.png?raw=true) 
 
 ![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/Gym_Spritesheet.png?raw=true)
