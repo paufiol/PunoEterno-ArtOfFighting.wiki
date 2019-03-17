@@ -1,14 +1,14 @@
-1. [Narrative Structure](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design/#narrative-structure)
+* [Narrative Structure](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design/#narrative-structure)
 
-     1.1 [Plot]()
+     * [Plot]()
 
-     1.2 [Main Characters](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design/#main-characters)
+     * [Main Characters](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design/#main-characters)
  
-     1.3 [VS. Characters](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design/#vs-characters)
+     * [VS. Characters](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design/#vs-characters)
 
-2. [Level Analysis](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design/#level-analysis)
+* [Level Analysis](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design/#level-analysis)
 
-3. [Gameplay](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design/#level-analysis)
+* [Gameplay](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design/#level-analysis)
 
 # Narrative structure
 
