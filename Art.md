@@ -1,12 +1,12 @@
-1. [Mood Analysis](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Art#mood-analysis)
+* [Mood Analysis](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Art#mood-analysis)
 
-   1.1 [General](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Art#general)
+   * [General](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Art#general)
 
-   1.2 [Game Manual]()
+   * [Game Manual]()
 
-2. [Sprites]()
+* [Sprites]()
 
-3. [Level art]()
+* [Level art]()
 
 # Mood Analysis
 ---
@@ -15,25 +15,25 @@
 
 The overall feeling of the game is eye-catching, with very exaggerated animations to make up for the lack of smooth transition between them, giving to the game dynamism and a feel of action. The history, as simple as it is, helps justify the acts of our protagonists while creating evil characters for the players to fight. 
 
-<img src="https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Art/art-of-fighting-criticsight-poster-2_q9zn.jpg?raw=true" alt="Concept" width="400" />
+<img src="https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Mood%20Analysis/art-of-fighting-criticsight-poster-2_q9zn.jpg" alt="Concept" width="400" />
 
    Art of fighting revolves essentially around karate and martial arts, and combat-wise is the main source of inspiration. The other main inspiration would be modern-day Japan, by showing different social-strates as you fight more influential enemies. We also have to keep in mind how it starts in a dojo, thus starting from an old place and into a more modern scenario, given a sense of evolution as the player advances over the levels.   
 
    The game itself, as it uses 16-bit spriting goes for the traditional drawn sprites (versus downscaled images). In order to be eye-catching, the saturation values for most of the colors are very high, and exploiting the NEO·GEO’s color handling uses a very varied palette. It is also important to mention that a strong style of shading is used, both to help imitate volume and emphasising the character’s muscularity. A new at the time feature that helps giving a more violent vibe to the game were alternative, damaged faces that would change depending on the damage taken by the character placed on top of the character itself.
 
-<img src="https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Art/ART1.jpg?raw=true" alt="Concept" width="500" />
+<img src="https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Mood%20Analysis/ART1.jpg" alt="Concept" width="500" />
 
 
 
 ## Game Manual
 
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Art/Manual/PG1.PNG?raw=true)
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Art/Manual/PG2.PNG?raw=true)
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Art/Manual/PG3.PNG?raw=true)
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Art/Manual/PG4.PNG?raw=true)
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Art/Manual/PG5.PNG?raw=true)
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Art/Manual/PG6.PNG?raw=true)
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Art/Manual/PG7.PNG?raw=true)
+![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Mood%20Analysis/PG1.PNG)
+![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Mood%20Analysis/PG2.PNG)
+![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Mood%20Analysis/PG3.PNG)
+![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Mood%20Analysis/PG4.PNG)
+![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Mood%20Analysis/PG5.PNG)
+![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Mood%20Analysis/PG6.PNG)
+![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Mood%20Analysis/PG7.PNG)
 
 # Sprites 
 ---
