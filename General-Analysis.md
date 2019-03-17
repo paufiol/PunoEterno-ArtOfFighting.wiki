@@ -143,9 +143,9 @@ Art of Fighting was followed by two sequels: Art of Fighting 2 released in 1992 
 
 * [Street Fighter Info](http://www.fangames.es/index.php/reviews/retro-analisis-street-fighter-ii/)
 
-* [Fighting genre] (https://www.redbull.com/sg-en/street-fighter-defining-the-fighting-game-genre)
+* [Fighting genre](https://www.redbull.com/sg-en/street-fighter-defining-the-fighting-game-genre)
 
-*[SNK History] (https://www.gamespot.com/articles/the-history-of-snk/1100-6089278/)
+*[SNK History](https://www.gamespot.com/articles/the-history-of-snk/1100-6089278/)
 
 
 
