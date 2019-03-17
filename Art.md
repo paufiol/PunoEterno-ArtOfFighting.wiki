@@ -38,16 +38,27 @@ The overall feeling of the game is eye-catching, with very exaggerated animation
 # Sprites 
 ---
 The entire folder with all the spritesheets can be found [here.]()
-* [Jack Turner]() ![]()
-* [John Crawley]() ![]()
-* [King]() ![]()
-* [Lee Pai Long]() ![]()
-* [Mickey Rogers]() ![]()
-* [Mr.Big]() ![]()
-* [Robert Garcia]() ![]()
-* [Ryo Sakazaki]() ![]()
-* [Ryuhaku Todoh]() ![]()
-* [Mr.Karate]() ![]()
+ 
+
+[*Jack Turner*](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Characters/Jack_Spritesheet.png) ![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Characters/Jack_Spritesheet.png)
+
+[*John Crawley*](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Characters/John_Spritesheet.png) ![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Characters/John_Spritesheet.png)
+
+[*King*](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Characters/King_Spritesheet.png) ![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Characters/King_Spritesheet.png)
+
+[*Lee Pai Long*](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Characters/Lee_Spritesheet.png) ![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Characters/Lee_Spritesheet.png)
+
+[*Mickey Rogers*](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Characters/Micky_Spritesheet.png) ![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Characters/Micky_Spritesheet.png)
+
+[*Mr.Big*](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Characters/mrbig_Spritesheet.png) ![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Characters/mrbig_Spritesheet.png)
+
+[*Robert Garcia*](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Characters/Robert_Spritesheet.png) ![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Characters/Robert_Spritesheet.png)
+
+[*Ryo Sakazaki*](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Characters/Ryo_Spritesheet.png) ![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Characters/Ryo_Spritesheet.png)
+
+[*Ryuhaku Todo*](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Characters/Todo_Spritesheet.png) ![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Characters/Todo_Spritesheet.png)
+
+[*Mr.Karate*](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Characters/MrKarate_Spritesheet.png) ![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Characters/MrKarate_Spritesheet.png)
 
 # Level Art
 ---
