@@ -23,22 +23,22 @@ The first screen you can see is the NEO-GEO logo and the model of the machine in
 
 After the NEO-GEO animation, we see an introduction of the story of the game, explaining who are both main characters and that they have to find Ryo's sister. We can also see a line of text that says "Insert Coin".
 
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/aof002.png?raw=true)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/UI/Menu%20Workflow/Workflow2.png)
 
 Once we've inserted a coin we move to the main menu, where we have 30 seconds to either press the 1P option to play Story Mode or the 2P one to play Player vs Player.
 
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/aof003.png) 
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/UI/Menu%20Workflow/Workflow3.png) 
 
 
 ### In Game (1P)
 
 If we press 1P Button, we will start a short tutorial about how to play. We can skip it pressing any button.
 
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/aof004.png)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/UI/Menu%20Workflow/Workflow4.png)
 
 After the tutorial is over, we move to a Player Selection screen where we can only choose two characters, Ryo or Roberto. We have 30 seconds to choose.
 
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/aof005.png)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/UI/Menu%20Workflow/Workflow5.png)
 
 Regardless of the character choice, the story and the UI flow will be the same. Along the game we will fight with 8 enemies in 8 different stages and all have an almost identical structure.
 
