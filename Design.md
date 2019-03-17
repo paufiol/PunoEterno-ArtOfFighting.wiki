@@ -74,9 +74,9 @@ Click on each scene image to see it in full resolution.
 
 ## Collision layout
 
-+ Red squares: Hitboxes appear during the active frames of an offensive move.
-+ Green squares: Hurtboxes surround the character defining the area in which he can be hitted, a hitbox most connect with it in order to deal damage to the character.
-+ Yellow squares: Follows the character sprite, establishing his current position.
++ **Red squares:** Hitboxes appear during the active frames of an offensive move.
++ **Green squares:** Hurtboxes surround the character defining the area in which he can be hitted, a hitbox most connect with it in order to deal damage to the character.
++ **Yellow squares:** Follows the character sprite, establishing his current position.
 
 # Gameplay 
 ---
