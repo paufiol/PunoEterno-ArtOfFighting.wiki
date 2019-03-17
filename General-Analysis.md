@@ -137,4 +137,15 @@ Art of Fighting was followed by two sequels: Art of Fighting 2 released in 1992 
 
 * [NEO·GEO Development wiki](https://wiki.neogeodev.org/index.php?title=Main_Page)
 
-* https://snk.fandom.com/wiki/Art_of_Fighting_(series)
+* [Art of Fighting wiki](https://snk.fandom.com/wiki/Art_of_Fighting_(series))
+
+* [Fatal Fury Info](https://www.culturaneogeo.com/reviews/ffuryrev)
+
+* [Street Fighter Info](http://www.fangames.es/index.php/reviews/retro-analisis-street-fighter-ii/)
+
+* [Fighting genre] (https://www.redbull.com/sg-en/street-fighter-defining-the-fighting-game-genre)
+
+*[SNK History] (https://www.gamespot.com/articles/the-history-of-snk/1100-6089278/)
+
+
+
