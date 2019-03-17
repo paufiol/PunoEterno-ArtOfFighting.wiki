@@ -87,45 +87,43 @@ Click on each scene image to see it in full resolution.
 
 **Ryo Sakazaki**
 
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/Ryo%20HurtBox.png?raw=true) ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/Ryo%20HitBox.png?raw=true) 
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Level%20Analysis/Collisions%20Layout/Ryo%20HurtBox.png) ![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Level%20Analysis/Collisions%20Layout/Robert%20Hitbox.png) 
 
 **Robert García**
 
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/Robert%20HurtBox.png?raw=true) ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/Robert%20Hitbox.png?raw=true) 
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Level%20Analysis/Collisions%20Layout/Robert%20HurtBox.png) ![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Level%20Analysis/Collisions%20Layout/Robert%20Hitbox.png) 
 
 **Ryuhaku Todo**
 
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/todo.png?raw=true)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Level%20Analysis/Collisions%20Layout/todo.png)
 
 **Jack Turner**
 
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/Jack%20HurtBox.png?raw=true) ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/Jack%20HitBox.png?raw=true)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Level%20Analysis/Collisions%20Layout/Jack%20HurtBox.png) ![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Level%20Analysis/Collisions%20Layout/Jack%20HitBox.png)
  
 **Lee Pai Long**
 
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/Lee%20HurtBoxes.png?raw=true) ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/Lee%20HitBox.png?raw=true)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Level%20Analysis/Collisions%20Layout/Lee%20HurtBoxes.png) ![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Level%20Analysis/Collisions%20Layout/Lee%20HitBox.png)
 
 **King**
 
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/King%20HurtBox.png?raw=true) ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/King%20HitBox.png?raw=true)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Level%20Analysis/Collisions%20Layout/King%20HurtBox.png) ![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Level%20Analysis/Collisions%20Layout/King%20HitBox.png)
 
 **Mickey Rogers**
 
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/mickey.png?raw=true)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Level%20Analysis/Collisions%20Layout/mickey.png)
 
 **John Crawley**
 
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/john.png?raw=true)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Level%20Analysis/Collisions%20Layout/john.png)
 
 **Mr. Big**
 
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/mr%20big.png?raw=true
-)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Level%20Analysis/Collisions%20Layout/mr%20big.png)
 
 **Mr. Karate**
 
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/mr%20karate.png?raw=true
-)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Level%20Analysis/Collisions%20Layout/mr%20karate.png)
 
 # Gameplay 
 ---
@@ -138,13 +136,13 @@ There are a few of points that the team has assessed as key for our version of t
 ---
 Albeit the core of the games are the fights, in the singleplayer history mode 3 minigames do exist. 
 
-![Minigames](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Minigames/minigames.png)
+![Minigames](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Gameplay/minigames.png)
 + **Bottle cut:** The user must stop a bar that automatically fills while trying to have the bar as full as possible. Grants additional energy for the rest of the campaign.
-![Bottle Cut](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Minigames/mingamebottles.png?raw=true) 
+![Bottle Cut](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Gameplay/mingamebottles.png) 
 + **Ice pillar smash:** The user must fill the bar by repeatedly smashing the A button before time is over. Grants additional strength for the rest of the campaign. 
-![Ice pillar smash](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Minigames/minigameice.png)
+![Ice pillar smash](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Gameplay/minigameice.png)
 + **“Haow-Ken” Practice:** The user must use their special combo five times before the time is up. Allows the use of said attack in-fight for the rest of the campaign.
-![Haow-Ken Practice](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Minigames/minigamedeathblow.png)
+![Haow-Ken Practice](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Gameplay/minigamedeathblow.png)
 
 ## Controls 
 ---
@@ -155,14 +153,14 @@ The following moves can be performed by all characters.
 
 | Input | Action Performed |
 |:---:|:---:|
-| ![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | Weak Punch |
-| ![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png)  or ![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png)  (Hold) | Restore Spirits |
-| ![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | Weak Kick |
-| ![D](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/D.png) | Taunt |
-| ![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png) +  ![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | Weak Punch | Hook Punch |
-| ![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png) + ![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | Shin Kick |
-| ![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png) + (![RIGHT](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)/![LEFT](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Left.png)) | Throw (Only if the character can **Throw**)|
-| ![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png) +  ![Air](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Air.png) | Walljump (Only if its close to the wall and the character can **Walljump**)|
+| ![A](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/A.png) | Weak Punch |
+| ![A](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/A.png)  or ![B](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/B.png)  (Hold) | Restore Spirits |
+| ![B](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/B.png) | Weak Kick |
+| ![D](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/D.png) | Taunt |
+| ![C](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/C.png) +  ![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | Weak Punch | Hook Punch |
+| ![C](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/C.png) + ![B](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/B.png) | Shin Kick |
+| ![C](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/C.png) + (![RIGHT](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Right.png)/![LEFT](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Left.png)) | Throw (Only if the character can **Throw**)|
+| ![C](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/C.png) +  ![Air](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Air.png) | Walljump (Only if its close to the wall and the character can **Walljump**)|
 
 **Super**-Moves can only be performed in Single-Player mode after learning them in the Bonus-Game.
 
@@ -174,10 +172,10 @@ Note: **Desperation**-Moves we're added to all characters from the versus mode, 
 
 | Name | Input | Spirit |
 |:---:|:---:|:---:|
-| Super Drop Kick | ![CDb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/CDb.png)+ ![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 20% | 
-| Slide Kick | ![Qcf](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcf.png) + ![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 20% | 
-| Knuckle Pad | ![Qcf](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcf.png) + ![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png)  | 20% | 
-| Sliding Knee | ![Qcf](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcf.png) + ![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png)  | 0% | 
+| Super Drop Kick | ![CDb](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/CDb.png)+ ![Right](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Right.png)+![B](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/B.png) | 20% | 
+| Slide Kick | ![Qcf](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Qcf.png) + ![B](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/B.png) | 20% | 
+| Knuckle Pad | ![Qcf](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Qcf.png) + ![A](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/A.png)  | 20% | 
+| Sliding Knee | ![Qcf](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Qcf.png) + ![C](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/C.png)  | 0% | 
 
 **Can Throw:** Yes (Bodyslam)
 
@@ -188,9 +186,9 @@ Note: **Desperation**-Moves we're added to all characters from the versus mode, 
 
 | Name | Input | Spirit |
 |:---:|:---:|:---:|
-| Mega Smash |  ![Qcf](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcf.png) + ![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 20% | 
-| Overdrive Kick |  ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png) + ![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 20%| 
-| Flying Attack | ![CDb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/CDb.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 20% | 
+| Mega Smash |  ![Qcf](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Qcf.png) + ![A](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/A.png) | 20% | 
+| Overdrive Kick |  ![Qcb](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Qcb.png) + ![B](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/B.png) | 20%| 
+| Flying Attack | ![CDb](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/CDb.png)+![Right](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Right.png)+![A](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/A.png) | 20% | 
 
 **Can Throw:** No
 
@@ -201,9 +199,9 @@ Note: **Desperation**-Moves we're added to all characters from the versus mode, 
 
 | Name | Input | Spirit |
 |:---:|:---:|:---:|
-| Venom Strike | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png) + ![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 20% | 
-| Gale Kick | ![Qcf](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcf.png) + ![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 20% |
-| 2-Layer Flying Kick| ![CDb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/CDb.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 25% |
+| Venom Strike | ![Qcb](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Qcb.png) + ![B](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/B.png) | 20% | 
+| Gale Kick | ![Qcf](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Qcf.png) + ![B](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/B.png) | 20% |
+| 2-Layer Flying Kick| ![CDb](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/CDb.png)+![Right](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Right.png)+![B](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/B.png) | 25% |
 
 **Can Throw:** No
 
@@ -214,10 +212,10 @@ Note: **Desperation**-Moves we're added to all characters from the versus mode, 
 
 | Name | Input | Spirit |
 |:---:|:---:|:---:|
-| Tetsu no Tsume High | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png) + ![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 20% | 
-| Testsu no Tsume Low | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png) + ![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 20%| 
-| Hyakuretsu Kyaku | ![CDb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/CDb.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png)  | 20% | 
-| Hyakuretsu Ken | ![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![Left](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Left.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png)| 40% | 
+| Tetsu no Tsume High | ![Qcb](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Qcb.png) + ![A](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/A.png) | 20% | 
+| Testsu no Tsume Low | ![Qcb](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Qcb.png) + ![B](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/B.png) | 20%| 
+| Hyakuretsu Kyaku | ![CDb](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/DCb.png)+![Right](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Right.png)+![B](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/B.png)  | 20% | 
+| Hyakuretsu Ken | ![Right](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Right.png)+![Left](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Left.png)+![Right](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Right.png)+![C](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/C.png)| 40% | 
 
 **Can Throw:** No
 
@@ -228,10 +226,10 @@ Note: **Desperation**-Moves we're added to all characters from the versus mode, 
 
 | Name | Input | Spirit |
 |:---:|:---:|:---:|
-| Punch Through | ![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png)(while dashing) | 0% | 
-| Ducking Punch | ![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png)(while dashing) | 0% | 
-| Burning Upper | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 20% |
-| Rolling Upper | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 20% |
+| Punch Through | ![A](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/A.png)(while dashing) | 0% | 
+| Ducking Punch | ![B](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/B.png)(while dashing) | 0% | 
+| Burning Upper | ![Qcb](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Qcb.png)+![A](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/A.png) | 20% |
+| Rolling Upper | ![Qcb](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Qcb.png)+![B](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/B.png) | 20% |
 
 **Can Throw:** No
 
@@ -243,8 +241,8 @@ Note: **Desperation**-Moves we're added to all characters from the versus mode, 
 
 | Name | Input | Spirit |
 |:---:|:---:|:---:|
-| Ground Blaster | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 20% | 
-| Cross Diving | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![UR](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/UR.png)+![Up](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Up.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 15% | 
+| Ground Blaster | ![Qcb](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Qcb.png)+![A](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/A.png) | 20% | 
+| Cross Diving | ![Qcb](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Qcb.png)+![UR](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/UR.png)+![Up](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Up.png)+![A](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/A.png) | 15% | 
 
 **Can Throw:** No
 
@@ -257,12 +255,12 @@ Note: **Desperation**-Moves we're added to all characters from the versus mode, 
 
 | Name | Input | Spirit |
 |:---:|:---:|:---:|
-| Ryu Geki Ken | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 20% | 
-| Ryuuga |![Dp](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Dp.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 0% | 
-| Hien Shippuu Kyaku | ![CDb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/CDb.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 25% | 
-| Genreikyaku | ![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![Left](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Left.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png) | 50% | 
-| **Super** Haoh Shoukou Ken | ![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![Hcf](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Hcf.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 75% | 
-| **Desperation** Ryuko Ranbu | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png) Then ![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 75% | 
+| Ryu Geki Ken | ![Qcb](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Qcb.png)+![A](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/A.png) | 20% | 
+| Ryuuga |![Dp](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Dp.png)+![A](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/A.png) | 0% | 
+| Hien Shippuu Kyaku | ![CDb](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/CDb.png)+![Right](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Right.png)+![B](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/B.png) | 25% | 
+| Genreikyaku | ![Right](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Right.png)+![Left](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Left.png)+![Right](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Right.png)+![C](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/C.png) | 50% | 
+| **Super** Haoh Shoukou Ken | ![Right](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Right.png)+![Hcf](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Hcf.png)+![A](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/A.png) | 75% | 
+| **Desperation** Ryuko Ranbu | ![Qcb](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Qcb.png)+![C](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/C.png) Then ![A](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/A.png) | 75% | 
 
 **Can Throw:** Yes (Kubi Kiri Nage)
 
@@ -273,12 +271,12 @@ Note: **Desperation**-Moves we're added to all characters from the versus mode, 
 
 | Name | Input | Spirit |
 |:---:|:---:|:---:|
-| Ko'ou Ken | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 20% | 
-| Kohou |![Dp](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Dp.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 0% | 
-| Hien Shippuu Kyaku | ![CDb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/CDb.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 25% | 
-| Zan Retsu Ken | ![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![Left](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Left.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png) | 50% | 
-| **Super** Haoh Shoukou Ken | ![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![Hcf](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Hcf.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 75% | 
-| **Desperation** Ryuko Ranbu | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png) Then ![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 75% | 
+| Ko'ou Ken | ![Qcb](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Qcb.png)+![A](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/A.png) | 20% | 
+| Kohou |![Dp](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Dp.png)+![A](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/A.png) | 0% | 
+| Hien Shippuu Kyaku | ![CDb](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/CDb.png)+![Right](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Right.png)+![B](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/B.png) | 25% | 
+| Zan Retsu Ken | ![Right](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Right.png)+![Left](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Left.png)+![Right](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Right.png)+![C](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/C.png) | 50% | 
+| **Super** Haoh Shoukou Ken | ![Right](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Right.png)+![Hcf](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Hcf.png)+![A](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/A.png) | 75% | 
+| **Desperation** Ryuko Ranbu | ![Qcb](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Qcb.png)+![C](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/C.png) Then ![A](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/A.png) | 75% | 
 
 **Can Throw:** Yes(Tomoe Nage)
 
@@ -289,7 +287,7 @@ Note: **Desperation**-Moves we're added to all characters from the versus mode, 
 
 | Name | Input | Spirit |
 |:---:|:---:|:---:|
-| Ground Blaster | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 20% | 
+| Ground Blaster | ![Qcb](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Qcb.png)+![A](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/A.png) | 20% | 
 
 
 **Can Throw:** No
@@ -301,11 +299,11 @@ Note: **Desperation**-Moves we're added to all characters from the versus mode, 
 
 | Name | Input | Spirit |
 |:---:|:---:|:---:|
-| Ko'ou Ken | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 15% | 
-| Kohou |![Dp](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Dp.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 0% | 
-| Hien Shippuu Kyaku | ![CDb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/CDb.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 15% |
-| Zan Retsu Ken | ![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![Left](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Left.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png) | 15% |
-| Haoh Shoukou Ken | ![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![Hcf](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Hcf.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 35% |
+| Ko'ou Ken | ![Qcb](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Qcb.png)+![A](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/A.png) | 15% | 
+| Kohou |![Dp](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Dp.png)+![A](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/A.png) | 0% | 
+| Hien Shippuu Kyaku | ![CDb](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/CDb.png)+![Right](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Right.png)+![B](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/B.png) | 15% |
+| Zan Retsu Ken | ![Right](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Right.png)+![Left](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Left.png)+![Right](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Right.png)+![C](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/C.png) | 15% |
+| Haoh Shoukou Ken | ![Right](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Right.png)+![Hcf](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Hcf.png)+![A](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/A.png) | 35% |
 
 
 **Can Throw:** Yes(Tomoe Nage)
