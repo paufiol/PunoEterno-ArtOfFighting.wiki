@@ -87,32 +87,32 @@ The entire folder with all the tilesets (plus some additional sprites that are b
 
 [Karuta](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/karuta.png)
 
-![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/karuta.png)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/Karuta_Spritesheet.png?raw=true)
 
 [Mac's Bar](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/jack_stage.png) 
 
-![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/jack_stage.png)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/Bar_Spritesheet.png?raw=true)
 
 [Chinatown](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/chinatown.png) 
 
-![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/chinatown.png)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/Chinatown_Spritesheet.png?raw=true)
 
 [*L'Amor* Restaurant](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/l_amor.png) 
 
-![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/l_amor.png)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/Restaurant_Spritesheet.png?raw=true)
 
 [Downtown](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/downtown.png) 
 
-![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/downtown.png)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/Downtown_Spritesheet.png?raw=true)
 
 [The Guardian](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/GUARDIAN.png) 
 
-![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/GUARDIAN.png)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/Carrier_Spritesheet.png?raw=true)
 
 [The Factory](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/factory.png) 
 
-![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/factory.png)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/Factory_Spritesheet.png?raw=true)
 
 [Karate gym](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/Karate%20Gym.png) 
 
-![](https://raw.githubusercontent.com/paufiol/PunoEterno-ArtOfFighting/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/Karate%20Gym.png)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Art/Sprites/Backgrounds/Backgrounds%20Spritesheets/Gym_Spritesheet.png?raw=true)
