@@ -55,7 +55,7 @@ One of the most important points is getting used and mastering the controls, com
 
 ## Each level
 
-**As Ryo Sakazaki**
+Click on each scene image to see it in full resolution.
 
 | Scene | Location | Opponent |  Information | Image |
 | :---: | :---: | :---: | :---: | :---: |
@@ -71,6 +71,12 @@ One of the most important points is getting used and mastering the controls, com
 | Scene 7 | The Factory | Mr. Big | Mr. Big the gangster boss will fight us with two sticks as weapons, his strongest point will be his energy requiring some extra hits to beat him. |[![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Stages/Stage_7.png?raw=true)](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Stages/Stage_7.png?raw=true)|
 | Scene 8 | Karate Gym | Mr. Karate | Finally Mr. Karate will be our last and strongest opponent, here we have to face the last difficulty jump, maximum energy and power along with a wide variety of combos. His own karate gym will be the last scenario. |[![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Stages/Stage_8.png?raw=true)](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Stages/Stage_2.png?raw=true)|
 <body></body>
+
+## Collision layout
+
++ Red squares: Hitboxes appear during the active frames of an offensive move.
++ Green squares: Hurtboxes surround the character defining the area in which he can be hitted, a hitbox most connect with it in order to deal damage to the character.
++ Yellow squares: Follows the character sprite, establishing his current position.
 
 # Gameplay 
 ---
