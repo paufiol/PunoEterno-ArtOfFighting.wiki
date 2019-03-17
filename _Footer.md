@@ -39,7 +39,17 @@
 
 
 * [Gameplay](https://github.com/paufiol/PunoEterno-ArtOfFighting/wiki/Design#gameplay)
-3. [UI](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/User-Interface)
+* [Game Workflow](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/User-Interface/#game-workflow)
+
+  * [Start and Main Menu](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/User-Interface/#start-and-main-menu)
+
+  * [In Game (1P)](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/User-Interface/#in-game-1p)
+
+  * [In Game (2P)](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/User-Interface/#in-game-2p)
+  
+* [HUD Analysis](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/User-Interface/#hud-analysis)
+
+* [UI Navigation Map](https://github.com/paufiol/PunoEterno-ArtOfFighting/wiki/User-Interface#ui-navigation-map)
 
 4. [Audio](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Audio)
 
