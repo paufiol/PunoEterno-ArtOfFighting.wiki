@@ -4,9 +4,9 @@
 
   * [Start and Main Menu](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/User-Interface/#start-and-main-menu)
 
-  * In Game (1P)
+  * [In Game (1P)](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/User-Interface/#in-game-1p)
 
-  * In Game (2P)
+  * [In Game (2P)](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/User-Interface/#in-game-2p)
   
 * [HUD Analysis](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/User-Interface/#hud-analysis)
 
@@ -30,7 +30,7 @@ Once we've inserted a coin we move to the main menu, where we have 30 seconds to
 ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/aof003.png) 
 
 
-## In Game (1P)
+### In Game (1P)
 
 If we press 1P Button, we will start a short tutorial about how to play. We can skip it pressing any button.
 
@@ -86,6 +86,17 @@ Every 2 enemies defeated you will go to bonus area where you have to choose a mi
 Finally, after defeating all enemies you have to introduce three characters to be registred at the Score List. After that the credits will appear and you will be returned to the "First Screen".
 
 ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/aof000k.png)
+
+### In Game (2P) 
+
+If we press "2P Button" on the main menu screen or during the single player mode, when you are fighting. You will go to a Character selector where both players have 10 seconds to choose a character before the fight starts. 
+
+![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/2PChars.png)
+
+After one of the players wins a fight, it will appears a screen with the player who won and a timer from 9 to 0 waiting for another fight. If no one joined, you will be redirected to Single player mode. If someone joins the fight you will redirected to choose a character to fight.
+
+![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/2PWIN.png)
+![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/2PCOUNT.png)
 
 
 ## HUD Analysis
