@@ -85,14 +85,39 @@ Click on each scene image to see it in full resolution.
    + Robert García
 
 ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/Robert%20HurtBox.png?raw=true) ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/Robert%20Hitbox.png?raw=true) 
+
    + Ryuhaku Todo
+
+![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/todo.png?raw=true)
+
    + Jack Turner
+
+![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/Jack%20HurtBox.png?raw=true) ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/Jack%20HitBox.png?raw=true)
+ 
    + Lee Pai Long
+
+![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/Lee%20HurtBoxes.png?raw=true) ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/Lee%20HitBox.png?raw=true)
+
    + King
+
+![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/King%20HurtBox.png?raw=true) ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/King%20HitBox.png?raw=true)
+
    + Mickey Rogers
+
+![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/mickey.png?raw=true)
+
    + John Crawley
+
+![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/john.png?raw=true)
+
    + Mr. Big
+
+![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/mr%20big.png?raw=true
+)
    + Mr. Karate
+
+![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/mr%20karate.png?raw=true
+)
 
 # Gameplay 
 ---
