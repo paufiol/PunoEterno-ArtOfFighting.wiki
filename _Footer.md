@@ -21,8 +21,24 @@
 
 * [History](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/General-Analysis#history)
 
-2. [Design](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design)
+* [Narrative Structure](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design/#narrative-structure)
 
+     * [Plot](https://github.com/paufiol/PunoEterno-ArtOfFighting/wiki/Design#plot)
+
+     * [Main Characters](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design/#main-characters)
+ 
+     * [VS. Characters](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design/#vs-characters)
+
+* [Level Analysis](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design/#level-analysis)
+
+     * [Difficulty](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design#difficulty)
+
+     * [Each Level](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design#each-level)
+
+     * [Collision Layout](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design#collision-layout)
+
+
+* [Gameplay](https://github.com/paufiol/PunoEterno-ArtOfFighting/wiki/Design#gameplay)
 3. [UI](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/User-Interface)
 
 4. [Audio](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Audio)
