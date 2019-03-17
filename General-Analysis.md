@@ -136,3 +136,5 @@ Art of Fighting was followed by two sequels: Art of Fighting 2 released in 1992 
  2007, *Charles MacDonald*](http://furrtek.free.fr/noclass/neogeo/mvstech.txt)
 
 * [NEO·GEO Development wiki](https://wiki.neogeodev.org/index.php?title=Main_Page)
+
+* https://snk.fandom.com/wiki/Art_of_Fighting_(series)
