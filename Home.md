@@ -19,7 +19,7 @@ In-game | Menu
 ### Developers
 
 
-<img src="http://i66.tinypic.com/2hrllpu.jpg" alt="Our Team" width="800"/>
+<img src="http://oi66.tinypic.com/2hrllpu.jpg" alt="Our Team" width="800"/>
 
 
 **Carlos Puig**
