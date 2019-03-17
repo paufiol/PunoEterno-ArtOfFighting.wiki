@@ -1,4 +1,4 @@
-![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/LOGO/Pu%C3%B1oEterno.png)
+![](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Home/LOGO/Pu%C3%B1oEterno.png?raw=true)
 
 
 # Art of Fighting
