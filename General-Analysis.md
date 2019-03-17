@@ -21,15 +21,15 @@
 ## Genre
 ---
 Fighting games are a genre of games where the main focus is on one versus one matches against the AI or another player. The objective is to deplete the opponent's health bar to zero, using simple attacks or combinations of attacks, called combinations or combos.
-Fighting games have many recognizable features shared between them. One of them is the Character roster, contain many distinctive characters with their own and unique appearance, moveset and playstile. 
+Fighting games have many recognizable features shared between them. One of them is the Character roster, contain many distinctive characters with their own and unique appearance, moveset and playstyle. 
 
 ![Character Roster](https://www.fightersgeneration.com/games/1-aof.gif)
 
 *Character Roster.*
 
-The user interface in this kind of games feels very unique of this genre, since it’s polished and clear in order to convey to the player all the information they may need quickly and simply.
-Gameplay mechanics are also a feature most of fighting games share, each one of them following their own style but with a similar structure. One of the most important mechanics are the combos and special moves which through a chain of specified buttons you can unleash a combination of attacks or a unique and powerful attack. Another mechanic that differentiates a game from the market is the overall pace of the game, which is achieved with the speed and range of the characters, the damage they deal and the time availible in each round.
-These moves give the characters their own unique playstyle and make them stand out from each other.
+The user interface in most fighting games feels unique to the genre because of its intuitivity, since it’s polished and clear in order to convey to the player all the information they may need quickly and simply.
+Gameplay mechanics are also a feature most of fighting games share, each one of them following their own style but with a similar structure. One of the most important mechanics are the combos and special moves which through a chain of specified buttons you can unleash a combination of attacks or a unique and powerful attack. These moves give the characters their own unique playstyle and make them stand out from each other. Another mechanic that differentiates a game from the market is the overall pace of the game, which is achieved with the speed and range of the characters, the damage they deal and the time availible in each round.
+
 
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxhEiAHGM9-cIJdKpbBI6D67q-dbhu0ucBNu0gLeK9XRwwnj7KHQ" alt="In game" width="350"/>
 
@@ -51,8 +51,8 @@ After losing his father on the fight against Geese, now the two brothers Terry a
 
 ### Street Fighter
 
-The sequel of Street Fighter developed by Capcom made his first appearance in 1991 for the “arcade” machines and only a year later it came to the Super Nintendo.
-Initially it had an eight character roster in order to fulfil his purpose, which was switching from the typical player versus AI to the player versus player.
+The sequel of Street Fighter developed by Capcom made his first appearance in 1991 for the “arcade” machines and only a year later it was ported to the Super Nintendo.
+Initially it had an eight character roster in order to fulfill his purpose, which was switching from the typical at the time player versus AI to the player versus player.
 
 <img src="https://cdn.hobbyconsolas.com/sites/navi.axelspringer.es/public/media/image/2016/02/564518-street-fighter-ii-analisis-retro.jpg" alt="Street Fighter 2" width="500"/>
 
