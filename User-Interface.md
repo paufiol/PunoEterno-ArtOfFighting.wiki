@@ -95,21 +95,22 @@ Finally, after defeating all enemies you have to introduce three characters to b
 **1. Picture and Name of the Fighter**
 
 **2. Life bar:** It is upside. When the fighter is damaged, the bar turns red. When is totally red, the fighter is defeated.
-Power bar: It is below. When the fighter uses a super attack or combo, the bar is consumed. It can be recovered pressing a button or kicking the adversary. If you don't have enought power, the fighter can't do combos or super attacks.
 
-**3. Timer:** It's a countdown timer of 60 seconds. When arrives to 0 the fight ends and wins who has more life.
+**3. Power bar:** It is below. When the fighter uses a super attack or combo, the bar is consumed. It can be recovered pressing a button or kicking the adversary. If you don't have enought power, the fighter can't do combos or super attacks.
 
-**4. High Score:** It is the High Score of anyone who played that game in those machine.
+**4. Timer:** It's a countdown timer of 60 seconds. When arrives to 0 the fight ends and wins who has more life.
 
-**5. Current Score:** It is the score of the current player.
+**5. High Score:** It is the Highest Score ever registered in any given machine.
 
-**6. Credit:** Count the credit of player 1 and player 2 sides.
+**6. Current Score:** It is the score of the current player.
 
-**7. 2P:** Indicates that a second player can join the fight.
+**7. Credit:** Count the credit of player 1 and player 2 sides.
 
-**8. Rounds Won:** Indicates how many rounds have you won. Who wins 2 rounds, win the fight.
+**8. 2P:** Indicates that a second player can join the fight.
 
-**9. Fights Won:** In Player vs Player mode, both players have a counter that counts how many fights have they won.
+**9. Rounds Won:** Indicates how many rounds have you won. Whoever wins 2 rounds, wins the fight.
+
+**10. Fights Won:** In Player vs Player mode, both players have a counter that counts how many fights have they won.
 
 ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/hudanalysis.png) 
 ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Menu%20Workflow/aof025.png)
