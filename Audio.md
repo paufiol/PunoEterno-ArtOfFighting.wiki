@@ -2,6 +2,7 @@
 ---
 If you prefer to navigate the audio folders manually, you can do so [here.](https://github.com/paufiol/PDF-A--TheArtOfFighting/tree/master/Wiki%20Material/Audio)
 
+Please keep in mind that Github does not reproduce .ogg nor .wav audio files, and therefore they have to be downloaded in order to be played.
 **Note:** Unless stated otherwise, if no **Before**-song is displayed it means the same as during fighting will play.
 
 | Level | Name | Scene where it plays |
