@@ -1,3 +1,7 @@
+* [Music](https://github.com/paufiol/PunoEterno-ArtOfFighting/wiki/Audio#music)
+
+* [Sound Effects] ()
+
 # Music 
 ---
 If you prefer to navigate the audio folders manually, you can do so [here.](https://github.com/paufiol/PDF-A--TheArtOfFighting/tree/master/Wiki%20Material/Audio)
