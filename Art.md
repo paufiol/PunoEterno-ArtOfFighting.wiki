@@ -2,11 +2,11 @@
 
    * [General](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Art#general)
 
-   * [Game Manual]()
+   * [Game Manual](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Art#game-manual)
 
-* [Sprites]()
+* [Sprites](https://github.com/paufiol/PunoEterno-ArtOfFighting/wiki/Art#sprites)
 
-* [Level art]()
+* [Level art](https://github.com/paufiol/PunoEterno-ArtOfFighting/wiki/Art/Art#level-art)
 
 # Mood Analysis
 ---
