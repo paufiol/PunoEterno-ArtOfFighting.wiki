@@ -38,8 +38,18 @@ The overall feeling of the game is eye-catching, with very exaggerated animation
 # Sprites 
 ---
 The entire folder with all the spritesheets can be found [here.]()
-
+* Jack Turner
+* John Crawley
+* King
+* Lee Pai Long
+* Mickey Rogers
+* Mr.Big
+* Robert Garcia
+* Ryo Sakazaki 
+* Ryuhaku Todoh
+* Mr.Karate
 
 # Level Art
 ---
-The entire folder with all the tilesets (plus some additional sprites) can be found [here.]()
+The entire folder with all the tilesets (plus some additional sprites that are background related) can be found [here.]()
+
