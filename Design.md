@@ -1,6 +1,6 @@
 * [Narrative Structure](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design/#narrative-structure)
 
-     * [Plot]()
+     * [Plot](https://github.com/paufiol/PunoEterno-ArtOfFighting/wiki/Design#plot)
 
      * [Main Characters](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design/#main-characters)
  
