@@ -4,6 +4,9 @@
 
    1.2 [Game Manual]()
 
+2. [Sprites]()
+
+3. [Level art]()
 
 # Mood Analysis
 ---
@@ -31,3 +34,12 @@ The overall feeling of the game is eye-catching, with very exaggerated animation
 ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Art/Manual/PG5.PNG?raw=true)
 ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Art/Manual/PG6.PNG?raw=true)
 ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Art/Manual/PG7.PNG?raw=true)
+
+# Sprites 
+---
+The entire folder with all the spritesheets can be found [here.]()
+
+
+# Level Art
+---
+The entire folder with all the tilesets (plus some additional sprites) can be found [here.]()
