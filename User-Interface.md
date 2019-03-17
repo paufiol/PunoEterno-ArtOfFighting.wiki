@@ -96,7 +96,7 @@ Finally, after defeating all enemies you have to introduce three characters to b
 
 **2. Life bar:** It is upside. When the fighter is damaged, the bar turns red. When is totally red, the fighter is defeated.
 
-**3. Power bar:** It is below. When the fighter uses a super attack or combo, the bar is consumed. It can be recovered pressing a button or kicking the adversary. If you don't have enought power, the fighter can't do combos or super attacks.
+**3. Power bar:** Right below the life bar, in green. When the fighter uses a super attack or combo, the bar is consumed. It can be recovered pressing a button or kicking the adversary. If you don't have enought power, the fighter can't do combos or super attacks.
 
 **4. Timer:** It's a countdown timer of 60 seconds. When arrives to 0 the fight ends and wins who has more life.
 
