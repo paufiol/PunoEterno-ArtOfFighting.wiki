@@ -212,12 +212,12 @@ Note: **Desperation**-Moves we're added to all characters from the versus mode, 
 ### Lee Pai Long
 ![Lee Pai Long](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Portraits/Lee%20Pai%20Long.png)
 
-| Name | Input | Spirit | Animation |
-|:---:|:---:|:---:|:---:|
-| Tetsu no Tsume High | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png) + ![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 20% | |
-| Testsu no Tsume Low | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png) + ![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 20%| |
-| Hyakuretsu Kyaku | ![CDb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/CDb.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png)  | 20% | |
-| Hyakuretsu Ken | ![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![Left](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Left.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png)| 40% | |
+| Name | Input | Spirit |
+|:---:|:---:|:---:|
+| Tetsu no Tsume High | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png) + ![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 20% | 
+| Testsu no Tsume Low | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png) + ![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 20%| 
+| Hyakuretsu Kyaku | ![CDb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/CDb.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png)  | 20% | 
+| Hyakuretsu Ken | ![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![Left](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Left.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png)| 40% | 
 
 **Can Throw:** No
 
@@ -226,12 +226,12 @@ Note: **Desperation**-Moves we're added to all characters from the versus mode, 
 ### Mickey Rogers
 ![Mickey Rogers](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Portraits/Mickey.png)
 
-| Name | Input | Spirit | Animation |
-|:---:|:---:|:---:|:---:|
-| Punch Through | ![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png)(while dashing) | 0% | |
-| Ducking Punch | ![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png)(while dashing) | 0% | |
-| Burning Upper | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 20% | |
-| Rolling Upper | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 20% | |
+| Name | Input | Spirit |
+|:---:|:---:|:---:|
+| Punch Through | ![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png)(while dashing) | 0% | 
+| Ducking Punch | ![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png)(while dashing) | 0% | 
+| Burning Upper | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 20% |
+| Rolling Upper | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 20% |
 
 **Can Throw:** No
 
@@ -241,10 +241,10 @@ Note: **Desperation**-Moves we're added to all characters from the versus mode, 
 
 ![Mr.Big](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Portraits/Mr.Big.png)
 
-| Name | Input | Spirit | Animation |
-|:---:|:---:|:---:|:---:|
-| Ground Blaster | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 20% | |
-| Cross Diving | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![UR](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/UR.png)+![Up](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Up.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 15% | |
+| Name | Input | Spirit |
+|:---:|:---:|:---:|
+| Ground Blaster | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 20% | 
+| Cross Diving | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![UR](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/UR.png)+![Up](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Up.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 15% | 
 
 **Can Throw:** No
 
@@ -255,16 +255,16 @@ Note: **Desperation**-Moves we're added to all characters from the versus mode, 
 ### Robert Garcia
 ![Robert Garcia](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Portraits/robert.png)
 
-| Name | Input | Spirit | Animation |
-|:---:|:---:|:---:|:---:|
-| Ryu Geki Ken | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 20% | |
-| Ryuuga |![Dp](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Dp.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 0% | |
-| Hien Shippuu Kyaku | ![CDb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/CDb.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 25% | |
-| Genreikyaku | ![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![Left](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Left.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png) | 50% | |
-| **Super** Haoh Shoukou Ken | ![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![Hcf](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Hcf.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 75% | |
-| **Desperation** Ryuko Ranbu | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png) Then ![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 75% | |
+| Name | Input | Spirit |
+|:---:|:---:|:---:|
+| Ryu Geki Ken | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 20% | 
+| Ryuuga |![Dp](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Dp.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 0% | 
+| Hien Shippuu Kyaku | ![CDb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/CDb.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 25% | 
+| Genreikyaku | ![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![Left](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Left.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png) | 50% | 
+| **Super** Haoh Shoukou Ken | ![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![Hcf](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Hcf.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 75% | 
+| **Desperation** Ryuko Ranbu | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png) Then ![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 75% | 
 
-**Can Throw:** Yes(Kubi Kiri Nage)
+**Can Throw:** Yes (Kubi Kiri Nage)
 
 **Can Walljump:** Yes
 
@@ -273,12 +273,12 @@ Note: **Desperation**-Moves we're added to all characters from the versus mode, 
 
 | Name | Input | Spirit | Animation |
 |:---:|:---:|:---:|:---:|
-| Ko'ou Ken | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 20% | |
-| Kohou |![Dp](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Dp.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 0% | |
-| Hien Shippuu Kyaku | ![CDb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/CDb.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 25% | |
-| Zan Retsu Ken | ![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![Left](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Left.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png) | 50% | |
-| **Super** Haoh Shoukou Ken | ![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![Hcf](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Hcf.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 75% | |
-| **Desperation** Ryuko Ranbu | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png) Then ![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 75% | |
+| Ko'ou Ken | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 20% | 
+| Kohou |![Dp](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Dp.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 0% | 
+| Hien Shippuu Kyaku | ![CDb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/CDb.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 25% | 
+| Zan Retsu Ken | ![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![Left](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Left.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png) | 50% | 
+| **Super** Haoh Shoukou Ken | ![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![Hcf](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Hcf.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 75% | 
+| **Desperation** Ryuko Ranbu | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png) Then ![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 75% | 
 
 **Can Throw:** Yes(Tomoe Nage)
 
@@ -287,9 +287,9 @@ Note: **Desperation**-Moves we're added to all characters from the versus mode, 
 ### Ryuhaku Todoh
 ![Ryuhaku Todoh](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Portraits/Ryuhaku.png)
 
-| Name | Input | Spirit | Animation |
-|:---:|:---:|:---:|:---:|
-| Ground Blaster | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 20% | |
+| Name | Input | Spirit |
+|:---:|:---:|:---:|
+| Ground Blaster | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 20% | 
 
 
 **Can Throw:** No
@@ -299,13 +299,13 @@ Note: **Desperation**-Moves we're added to all characters from the versus mode, 
 ### Mr.Karate
 ![Mr.Karate](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Portraits/Mr.Karate.png)
 
-| Name | Input | Spirit | Animation |
-|:---:|:---:|:---:|:---:|
-| Ko'ou Ken | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 15% | |
-| Kohou |![Dp](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Dp.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 0% | |
-| Hien Shippuu Kyaku | ![CDb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/CDb.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 15% | |
-| Zan Retsu Ken | ![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![Left](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Left.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png) | 15% | |
-| Haoh Shoukou Ken | ![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![Hcf](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Hcf.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 35% | |
+| Name | Input | Spirit |
+|:---:|:---:|:---:|
+| Ko'ou Ken | ![Qcb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Qcb.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 15% | 
+| Kohou |![Dp](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Dp.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 0% | 
+| Hien Shippuu Kyaku | ![CDb](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/CDb.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![B](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/B.png) | 15% |
+| Zan Retsu Ken | ![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![Left](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Left.png)+![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![C](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/C.png) | 15% |
+| Haoh Shoukou Ken | ![Right](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Right.png)+![Hcf](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/Hcf.png)+![A](https://raw.githubusercontent.com/paufiol/PDF-A--TheArtOfFighting/master/Wiki%20Material/Controls/A.png) | 35% |
 
 
 **Can Throw:** Yes(Tomoe Nage)
