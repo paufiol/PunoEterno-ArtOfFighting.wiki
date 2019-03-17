@@ -85,43 +85,44 @@ Click on each scene image to see it in full resolution.
 + **Green squares:** Hurtboxes surround the character defining the area in which he can be hitted, a hitbox most connect with it in order to deal damage to the character.
 + **Yellow squares:** Follows the character sprite, establishing his current position.
 
-   + Ryo Sakazaki
+**Ryo Sakazaki**
 
 ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/Ryo%20HurtBox.png?raw=true) ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/Ryo%20HitBox.png?raw=true) 
 
-   + Robert García
+**Robert García**
 
 ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/Robert%20HurtBox.png?raw=true) ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/Robert%20Hitbox.png?raw=true) 
 
-   + Ryuhaku Todo
+**Ryuhaku Todo**
 
 ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/todo.png?raw=true)
 
-   + Jack Turner
+**Jack Turner**
 
 ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/Jack%20HurtBox.png?raw=true) ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/Jack%20HitBox.png?raw=true)
  
-   + Lee Pai Long
+**Lee Pai Long**
 
 ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/Lee%20HurtBoxes.png?raw=true) ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/Lee%20HitBox.png?raw=true)
 
-   + King
+**King**
 
 ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/King%20HurtBox.png?raw=true) ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/King%20HitBox.png?raw=true)
 
-   + Mickey Rogers
+**Mickey Rogers**
 
 ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/mickey.png?raw=true)
 
-   + John Crawley
+**John Crawley**
 
 ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/john.png?raw=true)
 
-   + Mr. Big
+**Mr. Big**
 
 ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/mr%20big.png?raw=true
 )
-   + Mr. Karate
+
+**Mr. Karate**
 
 ![](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Collisions%20Layout/mr%20karate.png?raw=true
 )
