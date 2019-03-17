@@ -168,7 +168,7 @@ The following moves can be performed by all characters.
 Note: **Desperation**-Moves we're added to all characters from the versus mode, but the release version for NEO·GEO (which is the one we will go for) only has them for the two main characters.
 
 ### Jack Turner
-![Jack Turner](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Portraits/Jack.png)
+![Jack Turner](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Portraits/Jack.png)
 
 | Name | Input | Spirit |
 |:---:|:---:|:---:|
@@ -182,7 +182,7 @@ Note: **Desperation**-Moves we're added to all characters from the versus mode, 
 **Can Walljump:** No
 
 ### John Crawley
-![John Crawley](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Portraits/John.png)
+![John Crawley](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Portraits/John.png)
 
 | Name | Input | Spirit |
 |:---:|:---:|:---:|
@@ -195,7 +195,7 @@ Note: **Desperation**-Moves we're added to all characters from the versus mode, 
 **Can Walljump:** Yes
 
 ### King
-![King](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Portraits/King.png)
+![King](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Portraits/King.png)
 
 | Name | Input | Spirit |
 |:---:|:---:|:---:|
@@ -208,7 +208,7 @@ Note: **Desperation**-Moves we're added to all characters from the versus mode, 
 **Can Walljump:** Yes
 
 ### Lee Pai Long
-![Lee Pai Long](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Portraits/Lee%20Pai%20Long.png)
+![Lee Pai Long](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Portraits/Lee%20Pai%20Long.png)
 
 | Name | Input | Spirit |
 |:---:|:---:|:---:|
@@ -222,7 +222,7 @@ Note: **Desperation**-Moves we're added to all characters from the versus mode, 
 **Can Walljump:** Yes
 
 ### Mickey Rogers
-![Mickey Rogers](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Portraits/Mickey.png)
+![Mickey Rogers](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Portraits/Mickey.png)
 
 | Name | Input | Spirit |
 |:---:|:---:|:---:|
@@ -237,7 +237,7 @@ Note: **Desperation**-Moves we're added to all characters from the versus mode, 
 
 ### Mr.Big
 
-![Mr.Big](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Portraits/Mr.Big.png)
+![Mr.Big](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Portraits/Mr.Big.png)
 
 | Name | Input | Spirit |
 |:---:|:---:|:---:|
@@ -251,7 +251,7 @@ Note: **Desperation**-Moves we're added to all characters from the versus mode, 
 **Note:** Mr.Big cannot jump.
 
 ### Robert Garcia
-![Robert Garcia](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Portraits/robert.png)
+![Robert Garcia](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Portraits/robert.png)
 
 | Name | Input | Spirit |
 |:---:|:---:|:---:|
@@ -267,7 +267,7 @@ Note: **Desperation**-Moves we're added to all characters from the versus mode, 
 **Can Walljump:** Yes
 
 ### Ryo Sakazaki
-![Ryo Sazaki](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Portraits/Ryo.png)
+![Ryo Sazaki](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Portraits/Ryo.png)
 
 | Name | Input | Spirit |
 |:---:|:---:|:---:|
@@ -283,7 +283,7 @@ Note: **Desperation**-Moves we're added to all characters from the versus mode, 
 **Can Walljump:** Yes
 
 ### Ryuhaku Todoh
-![Ryuhaku Todoh](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Portraits/Ryuhaku.png)
+![Ryuhaku Todoh](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Portraits/Ryuhaku.png)
 
 | Name | Input | Spirit |
 |:---:|:---:|:---:|
@@ -295,7 +295,7 @@ Note: **Desperation**-Moves we're added to all characters from the versus mode, 
 **Can Walljump:** Yes
 
 ### Mr.Karate
-![Mr.Karate](https://github.com/paufiol/PDF-A--TheArtOfFighting/blob/master/Wiki%20Material/Design/Portraits/Mr.Karate.png)
+![Mr.Karate](https://github.com/paufiol/PunoEterno-ArtOfFighting/blob/master/Wiki%20Material/Design/Controls/Portraits/Mr.Karate.png)
 
 | Name | Input | Spirit |
 |:---:|:---:|:---:|
