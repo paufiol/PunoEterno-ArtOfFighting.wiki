@@ -10,9 +10,9 @@
 
      * [Difficulty](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design#difficulty)
 
-     * [Each Level](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design#each-level
+     * [Each Level](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design#each-level)
 
-     * [Collision Layout](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design#difficulty))
+     * [Collision Layout](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design#collision-layout)
 
 
 * [Gameplay](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/Design/#level-analysis)
