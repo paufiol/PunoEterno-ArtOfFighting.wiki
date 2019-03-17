@@ -10,7 +10,7 @@
   
 * [HUD Analysis](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/User-Interface/#hud-analysis)
 
-* [UI Navigation Map](https://github.com/paufiol/PDF-A--TheArtOfFighting/wiki/User-Interface/#ui-navigation-map)
+* [UI Navigation Map](https://github.com/paufiol/PunoEterno-ArtOfFighting/wiki/User-Interface#ui-navigation-map)
 
 
 ## Game Workflow
